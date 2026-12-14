@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>推進號｜UIUX 期中報告</title>
+<meta name="claude:search" content="推進號 UIUX 期中報告的網頁版簡報，共 25 頁，用 reveal.js 製作。用方向鍵或點擊翻頁，部分頁面會逐項出現內容。深藍星空底色配橘色重點，內容包含品牌、專題目的、人物誌、功能地圖、設計系統、各階段網頁調整、設計原則檢查、AI 協作紀錄與未來目標。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="lib/reveal.css">
+<style>
+html,body{margin:0;height:100%;background:#070a1f}
+.reveal{font-family:'Noto Sans TC','Microsoft JhengHei',Arial,sans-serif;color:#eef1ff}
+.reveal .slides{text-align:left}
+.reveal .slides>section{width:1920px;height:1080px;box-sizing:border-box;min-height:0}
+.reveal .slides section img{margin:0;border:0;box-shadow:none;max-width:none;max-height:none}
+.reveal .slides section h1,.reveal .slides section h2,.reveal .slides section h3{text-transform:none;letter-spacing:normal}
+.reveal .slides section b{font-weight:700}
+.reveal .controls{color:#ff8247}
+.reveal .progress{color:#ff8247;height:6px}
+.reveal aside.notes{display:none!important}
+.reveal .slides .pg{right:auto!important;left:128px;text-align:left!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.reveal .slides>section{padding:128px 128px 160px;background:#0d1233;color:#eef1ff;font-family:'Noto Sans TC','Microsoft JhengHei',Arial,sans-serif;display:flex;flex-direction:column}
+.reveal .slides>section.dark{background:#070a1f;color:#eef1ff}
+.reveal .slides .eyebrow{font-family:'Space Grotesk','Noto Sans TC',Arial,sans-serif;font-size:24px;font-weight:700;letter-spacing:.16em;color:#ff8247;margin:0}
+.reveal .slides .t{font-size:56px;font-weight:900;line-height:1.2;margin:12px 0 0;color:#f4f6ff}
+.reveal .slides .lede{font-size:28px;line-height:1.5;color:#b9c0e4;margin:16px 0 0}
+.reveal .slides .pg{position:absolute;right:128px;bottom:64px;width:200px;text-align:right;font-family:'Space Grotesk',Arial,sans-serif;font-size:24px;color:#a4add6;margin:0}
+.reveal .slides .tag{position:absolute;left:128px;bottom:64px;width:900px;font-size:24px;color:#a4add6;margin:0}
+.reveal .slides .row{display:flex;gap:56px;margin-top:44px;flex:1;min-height:0}
+.reveal .slides .shot{background:#070a1f;border-radius:20px;object-fit:contain}
+.reveal .slides .shotl{background:#1b2358;border-radius:20px;object-fit:contain}
+.reveal .slides .anns{display:flex;flex-direction:column;gap:24px;flex:1}
+.reveal .slides .ann{border-left:6px solid #ff8247;padding:4px 0 4px 24px}
+.reveal .slides .ann h3{font-size:28px;font-weight:700;margin:0 0 6px;line-height:1.35}
+.reveal .slides .ann p{font-size:26px;line-height:1.5;color:#b9c0e4;margin:0}
+.reveal .slides .ann .why{color:#4fe0b5;font-weight:500}
+.reveal .slides .cards{display:grid;gap:24px;margin-top:44px}
+.reveal .slides .c3{grid-template-columns:repeat(3,1fr)}
+.reveal .slides .c2{grid-template-columns:repeat(2,1fr)}
+.reveal .slides .card{background:#171e50;border:1px solid #2d3770;border-radius:20px;padding:32px}
+.reveal .slides .card.soft{background:#232c6b;border-color:#232c6b}
+.reveal .slides .card h3{font-size:32px;font-weight:700;margin:0 0 12px;line-height:1.3}
+.reveal .slides .card p{font-size:26px;line-height:1.55;color:#b9c0e4;margin:0}
+.reveal .slides .card .k{font-family:'Space Grotesk',Arial,sans-serif;font-size:26px;font-weight:700;color:#ff8247;margin:0 0 8px;letter-spacing:.1em}
+.reveal .slides .big{font-family:'Space Grotesk','Noto Sans TC',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1.1;margin:0}
+.reveal .slides .ok{color:#4fe0b5;font-weight:700}
+.reveal .slides .no{color:#ff7a9c;font-weight:700}
+.reveal .slides table.tb{border-collapse:collapse;width:100%;margin-top:36px;font-size:26px;color:#dfe3fb}
+.reveal .slides .tb th{text-align:left;padding:14px 18px;background:#232c6b;color:#f4f6ff;font-weight:700}
+.reveal .slides .tb td{padding:14px 18px;border-bottom:1px solid #2d3770;line-height:1.45;vertical-align:top}
+.reveal .slides .sw{display:flex;flex-direction:column;gap:10px}
+.reveal .slides .chip{height:120px;border-radius:16px;border:1px solid #3a4585}
+.reveal .slides .sw p{font-size:26px;margin:0;line-height:1.35}
+.reveal .slides .sw .hex{font-family:'Space Grotesk',Arial,sans-serif;color:#a4add6}
+.reveal .slides .btnp{display:inline-block;background:#c43f0e;color:#fbfcff;font-size:24px;font-weight:700;padding:14px 30px;border-radius:12px}
+.reveal .slides .btns{display:inline-block;border:2px solid #eef1ff;color:#eef1ff;font-size:24px;font-weight:700;padding:12px 28px;border-radius:12px}
+.reveal .slides .pill{display:inline-block;border:1.5px solid #2d3770;background:#171e50;color:#eef1ff;font-size:24px;font-weight:500;padding:8px 22px;border-radius:999px}
+.reveal .slides .pill.on{border-color:#ff8247;box-shadow:0 0 0 1px #ff8247 inset}
+.reveal .slides .inp{border:2px solid #2d3770;background:#0d1233;border-radius:12px;padding:12px 18px;font-size:24px;color:#a4add6}
+.reveal .slides .inp.err{border-color:#ff7a9c}
+.reveal .slides .route{display:flex;align-items:center;justify-content:space-between;margin-top:40px;position:relative}
+.reveal .slides .stop{display:flex;flex-direction:column;align-items:center;gap:8px;width:180px;position:relative}
+.reveal .slides .dot{width:36px;height:36px;border-radius:50%;background:#4fe0b5;border:4px solid #0d1233;box-shadow:0 0 0 2px #4fe0b5}
+.reveal .slides .stop p{margin:0;font-size:26px;font-weight:700;text-align:center}
+.reveal .slides .stop .pc{font-family:'Space Grotesk',Arial,sans-serif;color:#ff8247}
+.reveal .slides .line{position:absolute;left:90px;right:90px;top:18px;height:6px;background:#4fe0b5;border-radius:3px}
+.reveal .slides .num{display:inline-block;width:52px;height:52px;line-height:52px;text-align:center;border-radius:14px;background:#ff8247;color:#0d1233;font-family:'Space Grotesk',Arial,sans-serif;font-size:28px;font-weight:700;margin-bottom:14px}
+.reveal .slides .cap{font-size:26px;color:#b9c0e4;margin:12px 0 0;text-align:center}
+.reveal .slides .ba{display:grid;grid-template-columns:1fr 64px 1fr;gap:20px;align-items:stretch}
+.reveal .slides .ba .arrow{display:flex;align-items:center;justify-content:center}
+.reveal .slides .lab{font-family:'Space Grotesk',Arial,sans-serif;font-size:26px;font-weight:700;letter-spacing:.1em;margin:0 0 8px}
+.reveal .slides .cover h1{font-size:128px;font-weight:900;line-height:1.05;margin:20px 0 0;color:#fbfcff}
+.reveal .slides .cover .one{font-size:36px;line-height:1.5;color:#eef1ff;margin:28px 0 0;font-weight:500}
+.reveal .slides .cover .who{font-size:28px;color:#b9c0e4;margin:36px 0 0}
+.reveal .slides .logobox{display:flex;align-items:center;justify-content:center;width:520px;height:520px;border:3px dashed #ffb08a;border-radius:24px;background:#171e50}
+.reveal .slides .logobox p{font-size:28px;color:#eef1ff;text-align:center;margin:0;width:400px}
+.reveal .slides .pos .card{display:flex;flex-direction:column}
+.reveal .slides .rate{margin-top:auto;padding-top:20px;border-top:1px solid #2d3770;display:flex;flex-direction:column;gap:6px}
+.reveal .slides .pos .mid .rate{border-top-color:#e8703f}
+.reveal .slides .rate .rr{display:flex;align-items:center;gap:14px}
+.reveal .slides .card .rl{font-size:26px;color:#dfe3fb;margin:0;line-height:1.4}
+.reveal .slides .card .rs{flex:none;width:44px;height:40px;border-radius:10px;font-size:26px;font-weight:700;line-height:40px;text-align:center;margin:0}
+.reveal .slides .card .rs.ok{background:#4fe0b5;color:#0d1233}
+.reveal .slides .card .rs.mid2{background:#ffc24a;color:#0d1233}
+.reveal .slides .card .rs.no{background:#3a4585;color:#dfe3fb}
+.reveal .slides .pos .mid .rs.ok{background:#fbfcff;color:#c43f0e}
+.reveal .slides .axis{display:block;margin-top:36px;width:1664px;height:110px}
+.reveal .slides .kw{display:flex;gap:16px;margin-top:28px}
+.reveal .slides .kw span{font-size:28px;font-weight:700;padding:10px 26px;border-radius:999px;border:2px solid #ff8247;color:#eef1ff}
+.reveal .slides .persona{display:flex;flex-direction:column;gap:14px}
+.reveal .slides .persona .who{display:flex;gap:18px;align-items:center}
+.reveal .slides .persona .av{width:72px;height:72px;border-radius:50%;background:#ff8247;color:#0d1233;font-size:32px;font-weight:900;text-align:center;line-height:72px;flex:none}
+.reveal .slides .persona h3{margin:0}
+.reveal .slides .persona .lab{color:#ff8247;margin:6px 0 0}
+.reveal .slides .pos{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:24px;margin-top:40px;align-items:stretch}
+.reveal .slides .pos .mid{background:#c43f0e;border-color:#c43f0e}
+.reveal .slides .pos .mid h3,.reveal .slides .pos .mid p{color:#fbfcff}
+.reveal .slides .pos .mid .k{color:#ffe1cc}
+.reveal .slides .map{display:flex;flex-direction:column;align-items:center;margin-top:32px}
+.reveal .slides .root{background:#eef1ff;color:#0d1233;font-size:32px;font-weight:900;padding:14px 48px;border-radius:16px}
+.reveal .slides .stem{width:4px;height:28px;background:#6b76a8}
+.reveal .slides .branches{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;width:100%;border-top:4px solid #6b76a8;padding-top:28px}
+.reveal .slides .br{display:flex;flex-direction:column;gap:4px}
+.reveal .slides .arw{display:block;margin:0 auto;width:24px;height:22px;flex:none}
+.reveal .slides .br h3{font-size:28px;margin:0;padding:12px;text-align:center;background:#ff8247;color:#0d1233;border-radius:12px}
+.reveal .slides .br p{font-size:26px;margin:0;padding:10px 12px;text-align:center;background:#171e50;border:1px solid #2d3770;border-radius:10px;color:#dfe3fb}
+.reveal .slides .cvbg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;animation:drift 7s cubic-bezier(.2,.7,.2,1) both}
+.reveal .slides .cvshade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,rgba(13,18,51,.92) 0%,rgba(13,18,51,.7) 38%,rgba(13,18,51,0) 62%);animation:fadein 1.2s ease-out both}
+.reveal .slides .cvtext{position:absolute;left:128px;top:250px;width:820px}
+@keyframes drift{from{transform:scale(1.12);filter:brightness(.6)}}
+@keyframes fadein{from{opacity:0}}
+.reveal .slides .logowrap{width:520px;height:431px;border-radius:28px;animation:logoin 1s cubic-bezier(.2,1.3,.4,1) .2s both,glow 3s ease-in-out 1.2s infinite alternate}
+.reveal .slides .logoimg{width:520px;height:431px;border-radius:28px;object-fit:contain}
+@keyframes logoin{from{opacity:0;transform:scale(.7) rotate(-8deg)}}
+@keyframes glow{from{box-shadow:0 0 0 rgba(255,210,0,0)}to{box-shadow:0 0 60px rgba(255,210,0,.35)}}
+.reveal .slides .step.fragment{opacity:0;transform:translateY(40px);transition:opacity .6s ease-out,transform .6s cubic-bezier(.2,.8,.2,1)}
+.reveal .slides .step.fragment.visible{opacity:1;transform:none}
+.reveal .slides .step.fragment.visible.current-fragment{border-color:#ff8247;box-shadow:0 0 0 2px #ff8247 inset}
+.reveal .slides .rise{animation:rise .7s ease-out both}
+.reveal .slides .d1{animation-delay:.15s}
+.reveal .slides .d2{animation-delay:.3s}
+.reveal .slides .d3{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.reveal .slides .cut{background:transparent;object-fit:contain}
+.reveal .slides .doodle{display:block;margin:20px auto 0;width:100%;max-width:460px;height:auto}
+.reveal .slides .doodle.fragment{opacity:0;transform:translateY(28px) scale(.9);filter:blur(8px);transition:opacity .7s ease-out,transform .7s cubic-bezier(.2,1.2,.4,1),filter .7s ease-out}
+.reveal .slides .doodle.fragment.visible{opacity:1;transform:none;filter:none}
+.reveal .slides .slots{display:flex;gap:48px;margin-top:36px}
+.reveal .slides .slotbox{display:flex;flex-direction:column;align-items:center}
+.reveal .slides .slot{background:#171e50;border:3px dashed #3a4585;border-radius:20px;object-fit:contain}
+.reveal .slides .demo{display:flex;gap:32px;align-items:center;margin-top:16px}
+.reveal .slides .lap{display:flex;flex-direction:column;align-items:center;flex:none}
+.reveal .slides .lid{padding:18px;background:#1b2045;border:3px solid #3a4585;border-radius:24px}
+.reveal .slides .scr{position:relative;width:1030px;height:612px;background:#0d1233;overflow:hidden}
+.reveal .slides .scr .boot{position:absolute;left:0;top:280px;width:1030px;text-align:center;font-size:32px;font-weight:900;letter-spacing:.2em;color:#3a4585;margin:0}
+.reveal .slides .scr img{position:absolute;left:0;top:0;object-fit:cover;object-position:top}
+.reveal .slides .scr img.fragment{opacity:0;transform:scale(1.04);transition:opacity .6s ease-out,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal .slides .scr img.fragment.visible{opacity:1;transform:none}
+.reveal .slides .lapbase{width:1040px;height:22px;background:#2d3770;border-radius:0 0 18px 18px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.reveal .slides .stps{display:flex;flex-direction:column;gap:14px;flex:1;min-width:0}
+.reveal .slides .stp{background:#171e50;border:2px solid #2d3770;border-radius:16px;padding:14px 20px}
+.reveal .slides .stp .sh{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.reveal .slides .stp .num{width:40px;height:40px;line-height:40px;font-size:24px;border-radius:10px;margin:0;flex:none}
+.reveal .slides .stp h3{font-size:28px;margin:0}
+.reveal .slides .stp p{font-size:26px;line-height:1.5;color:#b9c0e4;margin:0}
+.reveal .slides .stp.fragment{opacity:.25;transform:translateX(24px);transition:opacity .5s ease-out,transform .5s ease-out,border-color .3s}
+.reveal .slides .stp.fragment.visible{opacity:.6;transform:none}
+.reveal .slides .stp.fragment.visible.current-fragment{opacity:1;border-color:#ff8247;box-shadow:0 0 0 2px #ff8247 inset}
+.reveal .slides .scr .split{position:absolute;left:0;top:0;width:1030px;height:612px;background:#0d1233;display:flex;gap:20px;justify-content:center;align-items:center}
+.reveal .slides .scr .split.fragment{opacity:0;transition:opacity .6s ease-out}
+.reveal .slides .scr .split.fragment.visible{opacity:1}
+.reveal .slides .scr .half{display:flex;flex-direction:column;align-items:center;gap:14px}
+.reveal .slides .scr .half img{position:static;object-fit:contain}
+.reveal .slides .scr .tagb,.reveal .slides .scr .taga{margin:0;font-size:24px;font-weight:700;padding:6px 16px;border-radius:999px;color:#fbfcff}
+.reveal .slides .scr .tagb{background:#7a2a3e;border:2px solid #ff7a9c}
+.reveal .slides .scr .taga{background:#0f6b55;border:2px solid #4fe0b5}
+.reveal .slides .stp.last.fragment.visible{opacity:1;border-color:#ff8247;box-shadow:0 0 0 2px #ff8247 inset}
+.reveal .slides .stp .ba1{color:#ff7a9c;margin-top:2px}
+.reveal .slides .stp .ba2{color:#4fe0b5;margin-top:0}
+.reveal .slides .tbx{font-size:26px;color:#dfe3fb}
+.reveal .slides .tbh,.reveal .slides .tbr{display:grid;grid-template-columns:280px 1fr}
+.reveal .slides .tbh span{padding:14px 18px;background:#232c6b;color:#f4f6ff;font-weight:700}
+.reveal .slides .tbr span{padding:14px 18px;border-bottom:1px solid #2d3770;line-height:1.45}
+.reveal .slides .brk.fragment{opacity:0;transform:translateX(-32px);transition:opacity .5s ease-out,transform .5s cubic-bezier(.2,.8,.2,1),background-color .3s}
+.reveal .slides .brk.fragment.visible{opacity:.5;transform:none}
+.reveal .slides .brk.fragment.visible.current-fragment{opacity:1;background:#232c6b;color:#fbfcff;box-shadow:inset 6px 0 0 #ff8247}
+.reveal .slides .brk.fragment.visible.current-fragment span:first-child{color:#ff8247;font-weight:700}
+.reveal .slides .codestage{flex:none;position:relative;width:1664px;height:660px;margin-top:24px}
+.reveal .slides .cs{position:absolute;left:0;top:0;width:1664px;height:660px;background:#0d1233;display:flex;flex-direction:column}
+.reveal .slides .cs.fragment{opacity:0;transition:opacity .6s ease-out}
+.reveal .slides .cs.fragment.visible{opacity:1}
+.reveal .slides .csh{font-size:36px;font-weight:900;margin:0 0 18px;color:#f4f6ff;line-height:1.2}
+.reveal .slides .csh b{font-family:'Space Grotesk',Arial,sans-serif;color:#ff8247;margin-right:16px}
+.reveal .slides .csh span{font-size:26px;font-weight:500;color:#b9c0e4;margin-left:18px}
+.reveal .slides .csrow{display:flex;gap:32px;align-items:flex-start}
+.reveal .slides .csl{flex:none;width:560px}
+.reveal .slides .csr{flex:1;min-width:0;background:#161d4d;border-radius:18px;padding:12px}
+.reveal .slides .csr img{display:block;width:100%;height:auto}
+.reveal .slides .mk{transform:scale(.875);transform-origin:0 0;margin-bottom:-55px;position:relative;width:640px;height:440px;box-sizing:border-box;border:3px solid #3d4ba0;border-radius:20px;background:#0b1030}
+.reveal .slides .mk .ar{position:absolute;box-sizing:border-box;border-radius:12px}
+.reveal .slides .bx{position:absolute;box-sizing:border-box;border:2px dashed #ff8247;background:#2e1f35;border-radius:10px;color:#ffb08a;font-size:22px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.35}
+.reveal .slides .bx small,.reveal .slides .lb small{font-size:19px;font-weight:500;color:#ffd0b8}
+.reveal .slides .lb{position:absolute;font-size:22px;font-weight:700;color:#ffb08a;text-align:center;line-height:1.3;margin:0}
+.reveal .slides .lb.y{color:#ffd60a}
+.reveal .slides .lb.y small{color:#ffe98a}
+.reveal .slides .mkcap{font-size:24px;color:#b9c0e4;line-height:1.5;margin:14px 0 0}
+.reveal .slides .mkcap b{color:#eef1ff}
+.reveal .slides .rwd{flex:none;position:relative;width:602px;height:612px}
+.reveal .slides .rwdg{position:absolute;left:0;top:0;width:602px;height:612px;display:flex;gap:22px;align-items:flex-start}
+.reveal .slides .rwdg.fragment{opacity:0;transition:opacity .5s ease-out}
+.reveal .slides .rwdg.fragment.visible{opacity:1}
+.reveal .slides .rwdg.fragment.visible:not(.current-fragment){opacity:0}
+.reveal .slides .phone{flex:none;width:282px;height:612px;box-sizing:border-box;border:8px solid #2b3050;border-radius:38px;overflow:hidden;background:#04060c;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.reveal .slides .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.reveal .slides .rwdt{flex:1;min-width:0;padding-top:6px}
+.reveal .slides .rwdt p{margin:0;font-size:24px;line-height:1.5;color:#b9c0e4}
+.reveal .slides .rwdt .rwtab{font-size:20px;font-weight:700;color:#a4add6;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.reveal .slides .rwn{flex:none;width:32px;height:32px;border-radius:8px;background:#ff8247;color:#0d1233;font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;font-weight:700;display:inline-block!important;line-height:32px!important;height:32px!important;text-align:center;vertical-align:middle;padding:0!important;margin:0;box-sizing:border-box}
+.reveal .slides .rwdt h3{margin:0;font-size:34px;line-height:1.25;color:#ff8247}
+.reveal .slides .rwdt .rwen{font-family:'Space Grotesk',Arial,sans-serif;font-size:24px;font-weight:700;color:#eef1ff;margin:2px 0 16px}
+.reveal .slides .rwdt .rwwhy{margin-top:16px;color:#4fe0b5;font-weight:700}
+</style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section id="cover" class="dark cover" data-transition="fade" style="background:#05081e">
+<img class="cvbg" style="top:90px" src="img/aa5222d1.jpg" alt="推進號網站首頁首屏（已拿掉標語文字）：太空人在國際太空站外漫步，背景是藍色地球；左上是推進號 Logo 與關於我們、聯絡資訊、實機預覽，右上是登入／註冊按鈕與獎盃圖示">
+<div class="cvshade" style="top:200px;height:880px;background:linear-gradient(90deg,rgba(5,8,30,.78) 0%,rgba(5,8,30,.55) 34%,rgba(5,8,30,0) 58%)"></div>
+<div class="cvtext" style="top:300px">
+<p class="eyebrow rise d1">期中報告 · 個人專題 · 自律習慣網站</p>
+<h1 class="rise d1">推進號</h1>
+<p class="one rise d2">讓想養成習慣的人，把每天完成的目標<br>變成火箭燃料、看見自己飛了多遠。</p>
+<p class="who rise d2">報告人：謝秉翰</p>
+</div>
+<p class="pg">1</p>
+<aside class="notes">開場 5 秒：我是謝秉翰，這是我的個人專題「推進號」，一個把每天的小目標變成燃料、推著火箭往前飛的自律習慣網站。背景就是網站首頁的首屏畫面（輪播第三張），保留上方導覽列，只把原本的標語換成報告標題。</aside>
+</section>
+<section id="brand" class="dark">
+<p class="eyebrow">PART A · 品牌介紹</p>
+<div style="display:flex;gap:80px;align-items:center;flex:1;margin-top:24px">
+<div style="flex:1">
+<h2 class="t" style="font-size:72px;margin:0">你的一小步<br>探索的一大步</h2>
+<p class="lede" style="margin-top:28px">核心理念：凡事都有開始，為什麼不是現在？<br>推進號把每天完成的小事變成燃料，陪你一路飛向想去的地方。</p>
+<div class="kw"><span>推進</span><span>探索</span><span>陪伴</span></div>
+<p class="lede" style="font-size:26px;margin-top:28px">Logo：名為「ORVECT」，結合 ORBIT（軌道）與 VECTOR（向量）——沿著軌道穩定前進，也朝著明確的方向推進。</p>
+</div>
+<div class="logowrap"><img class="logoimg" src="img/ea0abb10.jpg" alt="推進號 ORBIT Logo：深色背景上，黃色取景框框住一顆帶光環的黃色行星，行星中有一支火箭"></div>
+</div>
+<p class="pg">2</p>
+<aside class="notes">參考 Noctra 的「品牌介紹＋Logo Design」頁。關鍵字「推進・探索・陪伴」與 Logo 的含意是草稿，請依你的想法調整。Logo 名稱 ORVECT 是 ORBIT 加 VECTOR 的組合：軌道代表每天穩定繞行、不中斷，向量代表有方向、有力量地前進。右邊是 Logo，進場時旋轉放大，之後輕微發光。</aside>
+</section>
+<section id="purpose">
+<p class="eyebrow">PART A · 02 專題目的</p>
+<h2 class="t">把看不見的累積，變成看得見的飛行距離</h2>
+<div class="cards c3">
+<div class="card step fragment"><p class="k">動機</p><h3>目標常常撐不過一週</h3><p>運動、讀書、早睡這類目標，做了也沒有「往前走」的感覺，很快就放棄。</p>
+<svg class="doodle fragment" viewBox="0 0 460 220" width="460" height="220" aria-label="簡筆畫：一週七天的格子，前兩天打勾，之後都是空的虛線格；上方一條代表動力的線一路往下掉">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 40C120 38 170 52 230 78S360 118 430 126" stroke="#ff8247" stroke-width="5"/>
+<path d="M412 114L432 127L410 136" stroke="#ff8247" stroke-width="5"/>
+<g stroke="#eef1ff" stroke-width="4">
+<rect x="12" y="150" width="50" height="50" rx="8"/><rect x="76" y="150" width="50" height="50" rx="8"/>
+<path d="M24 175l10 10 18-22M88 175l10 10 18-22" stroke="#4fe0b5" stroke-width="5"/>
+</g>
+<g stroke="#a4add6" stroke-width="3" stroke-dasharray="8 8">
+<rect x="140" y="150" width="50" height="50" rx="8"/><rect x="204" y="150" width="50" height="50" rx="8"/><rect x="268" y="150" width="50" height="50" rx="8"/><rect x="332" y="150" width="50" height="50" rx="8"/><rect x="396" y="150" width="50" height="50" rx="8"/>
+</g>
+</g>
+<text x="30" y="24" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#ff8247">動力</text>
+</svg></div>
+<div class="card step fragment"><p class="k">要解決的問題</p><h3>待辦清單只有打勾</h3><p>一般清單看不到累積；漏掉一天只剩挫折感，沒有理由隔天再回來。</p>
+<svg class="doodle fragment" viewBox="0 0 460 220" width="460" height="220" aria-label="簡筆畫：一張打勾清單，旁邊是一條空空的進度條和一個大問號，表示看不出累積了多少">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eef1ff" stroke-width="4">
+<rect x="30" y="24" width="190" height="186" rx="14"/>
+<path d="M95 24v-10h60v10"/>
+<rect x="52" y="56" width="28" height="28" rx="6"/><path d="M96 70h100"/>
+<rect x="52" y="108" width="28" height="28" rx="6"/><path d="M96 122h100"/>
+<rect x="52" y="160" width="28" height="28" rx="6"/><path d="M96 174h70"/>
+<path d="M57 70l7 7 12-15M57 122l7 7 12-15" stroke="#4fe0b5" stroke-width="5"/>
+<rect x="262" y="150" width="176" height="30" rx="15" stroke="#a4add6"/>
+<path d="M322 52c0-24 52-24 52 2 0 22-26 20-26 44" stroke="#ff8247" stroke-width="7"/>
+<path d="M348 122v2" stroke="#ff8247" stroke-width="9"/>
+</g>
+</svg></div>
+<div class="card step fragment"><p class="k">想帶來的改變</p><h3>每件小事都推火箭一把</h3><p>完成目標就加燃料，距離看得見；和朋友組隊比排行，讓「明天再做一次」有動力。</p>
+<svg class="doodle fragment" viewBox="0 0 460 220" width="460" height="220" aria-label="簡筆畫：打勾變成一滴燃料，燃料推動火箭沿著虛線航道飛向有光環的行星">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<rect x="14" y="150" width="46" height="46" rx="8" stroke="#eef1ff"/>
+<path d="M24 172l10 10 18-22" stroke="#4fe0b5" stroke-width="5"/>
+<path d="M70 173h26M88 165l9 8-9 8" stroke="#a4add6"/>
+<path d="M128 146c14 18 20 28 20 38a20 20 0 0 1-40 0c0-10 6-20 20-38z" stroke="#4fe0b5"/>
+<path d="M160 173h26M178 165l9 8-9 8" stroke="#a4add6"/>
+<g transform="rotate(-35 240 150)" stroke="#eef1ff">
+<path d="M240 104c18 14 22 40 14 64h-28c-8-24-4-50 14-64z"/>
+<circle cx="240" cy="134" r="8"/>
+<path d="M226 152l-12 18h14M254 152l12 18h-14"/>
+<path d="M232 172c2 12 6 18 8 22 2-4 6-10 8-22" stroke="#ff8247"/>
+</g>
+<path d="M270 110C310 70 340 60 370 66" stroke="#a4add6" stroke-dasharray="6 10"/>
+<circle cx="404" cy="70" r="32" stroke="#ff8247"/>
+<ellipse cx="404" cy="70" rx="52" ry="14" transform="rotate(-18 404 70)" stroke="#ff8247"/>
+</g>
+</svg></div>
+</div>
+<p class="pg">3</p>
+<aside class="notes">動機的句子是草稿，請換成你自己真實的經驗。這一頁是地基：後面每個功能都要能連回「看得見的累積」。共 6 次點擊：每張卡片先出現文字，下一次點擊再浮現簡筆畫。簡筆畫：一週只撐兩天、清單看不出累積、打勾變燃料推火箭。</aside>
+</section>
+<section id="persona">
+<p class="eyebrow">PART A · 02 專題目的｜目標使用者與人物誌</p>
+<h2 class="t">想養成習慣、卻常常半途而廢的人</h2>
+<div class="cards c2" style="margin-top:36px">
+<div class="card persona step fragment" data-fragment-index="1">
+<div class="who"><div class="av">晴</div><div><h3>想調整作息的大學生</h3></div></div>
+<p class="lab">需求</p><p>早睡、固定讀書，替考試和實習做準備。</p>
+<p class="lab">痛點</p><p>自己訂的目標撐不過一週，打勾清單看不出累積。</p>
+</div>
+<div class="card persona step fragment" data-fragment-index="2">
+<div class="who"><div class="av">哲</div><div><h3>想固定運動的上班族</h3></div></div>
+<p class="lab">需求</p><p>每週運動、多喝水，和朋友互相督促。</p>
+<p class="lab">痛點</p><p>下班很累，打卡 App 只有數字，一個人很難堅持。</p>
+</div>
+</div>
+<div class="card soft step fragment" data-fragment-index="3" style="margin-top:24px;padding:24px 32px"><p><b>共同特點：</b>有想養成的習慣、喜歡看得見的進度、會被朋友和排名激勵。</p></div>
+<p class="pg">4</p>
+<aside class="notes">參考 Noctra 的人物誌頁：每個人物寫需求與痛點，最後歸納共同特點。這兩位是草稿，請換成你實際設定或訪談過的對象。</aside>
+</section>
+<section id="positioning">
+<p class="eyebrow">PART A · 02 專題目的｜產品定位</p>
+<h2 class="t">介於「打卡工具」與「遊戲化 RPG」之間</h2>
+<div class="pos">
+<div class="card rise d1"><p class="k">習慣打卡／專注工具</p><h3>例：Forest、Streaks</h3><p><b>優勢：</b>操作簡單、回饋即時。</p><p style="margin-top:10px"><b>痛點：</b>多半一個人用，累積感弱，容易膩。</p>
+<div class="rate"><div class="rr"><p class="rs ok">強</p><p class="rl">上手容易</p></div><div class="rr"><p class="rs no">弱</p><p class="rl">看得見累積</p></div><div class="rr"><p class="rs no">弱</p><p class="rl">好友互動</p></div></div></div>
+<div class="card mid rise d2"><p class="k">推進號</p><h3>完成就加燃料，看得見飛多遠</h3><p>規則只有一條；把累積變成一條航道，再加上好友排行和組隊，讓人願意明天再回來。</p>
+<div class="rate"><div class="rr"><p class="rs ok">強</p><p class="rl">上手容易</p></div><div class="rr"><p class="rs ok">強</p><p class="rl">看得見累積</p></div><div class="rr"><p class="rs ok">強</p><p class="rl">好友互動</p></div></div></div>
+<div class="card rise d3"><p class="k">遊戲化 RPG</p><h3>例：Habitica</h3><p><b>優勢：</b>角色成長、很有趣。</p><p style="margin-top:10px"><b>痛點：</b>規則多、上手慢，容易變成只在玩遊戲。</p>
+<div class="rate"><div class="rr"><p class="rs no">弱</p><p class="rl">上手容易</p></div><div class="rr"><p class="rs mid2">中</p><p class="rl">看得見累積</p></div><div class="rr"><p class="rs mid2">中</p><p class="rl">好友互動</p></div></div></div>
+</div>
+<svg class="axis rise d3" viewBox="0 0 1664 110" width="1664" height="110" aria-label="定位光譜：一條由左到右的軸線，左端是「工具感：簡單、但一個人」，右端是「遊戲感：好玩、但規則多」；Forest／Streaks 在左、Habitica 在右，推進號以橘色大圓點落在正中間">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 34H1640" stroke="#6b76a8" stroke-width="4"/>
+<path d="M40 22L22 34L40 46M1624 22L1642 34L1624 46" stroke="#6b76a8" stroke-width="4"/>
+</g>
+<circle cx="256" cy="34" r="12" fill="#a4add6"/>
+<circle cx="1407" cy="34" r="12" fill="#a4add6"/>
+<circle cx="832" cy="34" r="22" fill="#ff8247" stroke="#0d1233" stroke-width="5"/>
+<g font-family="Noto Sans TC, Arial, sans-serif" font-size="24">
+<text x="24" y="94" fill="#a4add6">◀ 工具感：簡單，但一個人</text>
+<text x="1640" y="94" fill="#a4add6" text-anchor="end">遊戲感：好玩，但規則多 ▶</text>
+<text x="832" y="94" fill="#ff8247" font-weight="700" text-anchor="middle">推進號：簡單＋看得見＋一起玩</text>
+</g>
+</svg>
+<p class="pg">5</p>
+<aside class="notes">參考 Noctra 的平台定位頁：左右兩類競品的優勢與痛點，中間是自己的定位。競品例子可以換成你實際用過的 App。新增：每張卡片下方用「強／中／弱」比較「上手容易、看得見累積、好友互動」，評估是我們自己的主觀評估，可依實際使用經驗調整；底部光譜軸一眼看出推進號落在工具與遊戲中間。講法：左邊簡單但容易膩，右邊好玩但太複雜，我們取中間。</aside>
+</section>
+<section id="funcmap">
+<p class="eyebrow">PART A · 02 專題目的｜功能地圖</p>
+<h2 class="t">五大功能，圍繞「每天加燃料」</h2>
+<div class="map">
+<div class="root">推進號</div>
+<div class="stem"></div>
+<div class="branches">
+<div class="br step fragment" data-fragment-index="1" style="box-shadow:none"><h3>自訂目標</h3><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>新增目標</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>設定燃料值</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>每日勾選完成</p></div>
+<div class="br step fragment" data-fragment-index="2" style="box-shadow:none"><h3>飛行進度</h3><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>累積飛行距離</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>航道里程碑</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>剩餘距離提示</p></div>
+<div class="br step fragment" data-fragment-index="3" style="box-shadow:none"><h3>好友排行</h3><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>聯盟晉升</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>團隊排行</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>團隊獎勵</p></div>
+<div class="br step fragment" data-fragment-index="4" style="box-shadow:none"><h3>座駕改裝</h3><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>零件兌換</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>機械臂改裝</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>換一艘新火箭</p></div>
+<div class="br step fragment" data-fragment-index="5" style="box-shadow:none"><h3>會員</h3><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>登入／註冊</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>方案訂閱</p><svg class="arw" viewBox="0 0 24 22" width="24" height="22" aria-label="向下箭頭"><path d="M12 2v15M5 11l7 8 7-8" fill="none" stroke="#ff8247" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><p>常見問題</p></div>
+</div>
+</div>
+<p class="lede step fragment" data-fragment-index="6" style="font-size:26px;margin-top:28px;box-shadow:none">航道：地球 0% → 月球 7% → 火星 18% → 木星 33% → 土星 52% → 天王星 74% → 海王星 100%（每天 100 燃料，100 天抵達）</p>
+<p class="pg">6</p>
+<aside class="notes">參考 Noctra 的 Functional Map。底下的航道里程碑依行星真實順序排列；燃料以絕對值累積，所以多加目標不會讓距離變少。橘色箭頭：每個功能內由上往下是使用者操作的先後順序。簡報時每按一下出現一個功能，由左到右依序講，最後再出現航道。</aside>
+</section>
+<section id="flow">
+<p class="eyebrow">PART A · 02 專題目的｜核心流程</p>
+<h2 class="t">使用者的一天：從打勾到火箭前進</h2>
+<svg class="rise" aria-label="核心流程地圖：一條發光航道以相等間距串起七座浮空島。1 註冊／登入 → 2 設定目標與燃料值 → 3 每日任務達成 → 4 獲得任務達成獎勵 → 5 燃料錶：每累積 100 燃料 → 6 火箭前進・解鎖里程碑 → 7 每週排行・兌換零件。否：粉紅虛線從第 3 站繞一圈回到第 3 站：沒達成每日基礎任務，會依照飛行距離決定火箭狀態。" viewBox="0 0 1664 650" width="1664" height="650" style="margin-top:16px">
+<defs>
+<radialGradient id="nb1" cx="25%" cy="30%" r="45%"><stop offset="0" stop-color="#5b2d8f" stop-opacity=".55"/><stop offset="1" stop-color="#5b2d8f" stop-opacity="0"/></radialGradient>
+<radialGradient id="nb2" cx="78%" cy="70%" r="45%"><stop offset="0" stop-color="#1d5fa8" stop-opacity=".5"/><stop offset="1" stop-color="#1d5fa8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#6fe3ff" stop-opacity=".55"/><stop offset="1" stop-color="#6fe3ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff8247" stop-opacity=".6"/><stop offset="1" stop-color="#ff8247" stop-opacity="0"/></radialGradient>
+<linearGradient id="rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4170"/><stop offset="1" stop-color="#1e1a3a"/></linearGradient>
+<marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff7a9c"/></marker>
+</defs>
+<rect x="2" y="2" width="1660" height="646" rx="28" fill="#090c26" stroke="#2d3770" stroke-width="2"/>
+<rect x="2" y="2" width="1660" height="646" rx="28" fill="url(#nb1)"/><rect x="2" y="2" width="1660" height="646" rx="28" fill="url(#nb2)"/>
+<g fill="#dfe8ff" opacity=".7"><circle cx="546" cy="112" r="1"/><circle cx="138" cy="347" r="1.5"/><circle cx="966" cy="575" r="1.2"/><circle cx="81" cy="285" r="1"/><circle cx="411" cy="356" r="1"/><circle cx="1363" cy="96" r="1.2"/><circle cx="1044" cy="376" r="1"/><circle cx="957" cy="262" r="1.2"/><circle cx="96" cy="544" r="1.5"/><circle cx="701" cy="350" r="2.5"/><circle cx="521" cy="518" r="1.2"/><circle cx="187" cy="368" r="1.2"/><circle cx="625" cy="354" r="1"/><circle cx="937" cy="398" r="2"/><circle cx="1125" cy="281" r="1.5"/><circle cx="776" cy="583" r="1.5"/><circle cx="507" cy="505" r="1.2"/><circle cx="153" cy="203" r="2"/><circle cx="1441" cy="465" r="1.5"/><circle cx="1009" cy="65" r="2.5"/><circle cx="699" cy="482" r="1.2"/><circle cx="1536" cy="277" r="1"/><circle cx="1262" cy="370" r="1.5"/><circle cx="572" cy="234" r="2"/><circle cx="962" cy="298" r="1"/><circle cx="1554" cy="309" r="1"/><circle cx="119" cy="448" r="2.5"/><circle cx="1633" cy="521" r="1.5"/><circle cx="1184" cy="561" r="1.5"/><circle cx="57" cy="302" r="1.2"/><circle cx="1012" cy="321" r="1.2"/><circle cx="1268" cy="99" r="1.2"/><circle cx="666" cy="579" r="2"/><circle cx="151" cy="294" r="2.5"/><circle cx="471" cy="104" r="2"/><circle cx="1423" cy="190" r="2"/><circle cx="1622" cy="436" r="2"/><circle cx="1575" cy="112" r="1.2"/><circle cx="266" cy="422" r="1"/><circle cx="808" cy="379" r="1.5"/><circle cx="478" cy="109" r="2.5"/><circle cx="620" cy="365" r="1.2"/><circle cx="1141" cy="334" r="2.5"/><circle cx="1084" cy="471" r="2"/><circle cx="1481" cy="496" r="2.5"/><circle cx="657" cy="263" r="1"/><circle cx="802" cy="264" r="1.2"/><circle cx="129" cy="147" r="1.2"/><circle cx="199" cy="386" r="1"/><circle cx="20" cy="112" r="1"/><circle cx="1561" cy="394" r="1"/><circle cx="1440" cy="395" r="1.2"/><circle cx="1050" cy="603" r="2.5"/><circle cx="611" cy="95" r="2"/><circle cx="1633" cy="304" r="2"/><circle cx="526" cy="108" r="1.5"/><circle cx="1222" cy="312" r="1.2"/><circle cx="859" cy="145" r="2.5"/><circle cx="607" cy="441" r="1"/><circle cx="1251" cy="202" r="1"/><circle cx="1151" cy="179" r="1.5"/><circle cx="1495" cy="237" r="1.2"/><circle cx="885" cy="495" r="1.5"/><circle cx="1054" cy="394" r="1.2"/><circle cx="1329" cy="519" r="1.2"/><circle cx="345" cy="321" r="1"/><circle cx="1627" cy="502" r="2"/><circle cx="441" cy="442" r="1.5"/><circle cx="746" cy="592" r="1.5"/><circle cx="1571" cy="242" r="1.2"/><circle cx="186" cy="307" r="1.5"/><circle cx="352" cy="401" r="2.5"/><circle cx="1385" cy="312" r="1.5"/><circle cx="1319" cy="72" r="1"/><circle cx="1497" cy="497" r="1.2"/><circle cx="796" cy="129" r="1.5"/><circle cx="161" cy="597" r="2"/><circle cx="772" cy="473" r="1"/><circle cx="1197" cy="124" r="1.2"/><circle cx="65" cy="380" r="2"/><circle cx="1330" cy="109" r="2.5"/><circle cx="1612" cy="421" r="1.5"/><circle cx="273" cy="354" r="1"/><circle cx="43" cy="612" r="1"/><circle cx="875" cy="590" r="2"/><circle cx="1622" cy="139" r="1.2"/><circle cx="65" cy="150" r="2.5"/><circle cx="411" cy="378" r="1.5"/><circle cx="904" cy="529" r="1"/><circle cx="1498" cy="236" r="2"/></g>
+<path d="M560 150L563 157L570 160L563 163L560 170L557 163L550 160L557 157Z" fill="#fff" opacity=".85"/>
+<path d="M1110 160L1113 167L1120 170L1113 173L1110 180L1107 173L1100 170L1107 167Z" fill="#fff" opacity=".85"/>
+<path d="M220 570L223 577L230 580L223 583L220 590L217 583L210 580L217 577Z" fill="#fff" opacity=".85"/>
+<path d="M1400 600L1403 607L1410 610L1403 613L1400 620L1397 613L1390 610L1397 607Z" fill="#fff" opacity=".85"/>
+<path d="M60 240L63 247L70 250L63 253L60 260L57 253L50 250L57 247Z" fill="#fff" opacity=".85"/>
+<path d="M1610 320L1613 327L1620 330L1613 333L1610 340L1607 333L1600 330L1607 327Z" fill="#fff" opacity=".85"/>
+<g stroke="#6b76a8" stroke-width="1.5" opacity=".6" fill="#a4add6"><path d="M1560 110L1600 150L1640 140" fill="none"/><circle cx="1560" cy="110" r="3"/><circle cx="1600" cy="150" r="3"/><circle cx="1640" cy="140" r="3"/><path d="M1180 570L1230 600L1290 585" fill="none"/><circle cx="1180" cy="570" r="3"/><circle cx="1230" cy="600" r="3"/><circle cx="1290" cy="585" r="3"/></g>
+<g fill="none" stroke="#6fe3ff" stroke-width="3" opacity=".45" stroke-linecap="round"><path d="M22 90V40Q22 22 40 22H120"/><path d="M1544 22H1624Q1642 22 1642 40V90"/><path d="M22 560V610Q22 628 40 628H120"/><path d="M1544 628H1624Q1642 628 1642 610V560"/><path d="M700 10H964" stroke-width="5"/></g>
+<g fill="none" stroke-linecap="round"><path d="M140 410C244 410 266 210 370 210C474 210 496 410 600 410C704 410 726 210 830 210C934 210 956 410 1060 410C1164 410 1186 210 1290 210C1394 210 1416 410 1520 410" stroke="#6fe3ff" stroke-width="22" opacity=".12"/><path d="M140 410C244 410 266 210 370 210C474 210 496 410 600 410C704 410 726 210 830 210C934 210 956 410 1060 410C1164 410 1186 210 1290 210C1394 210 1416 410 1520 410" stroke="#6fe3ff" stroke-width="9" opacity=".3"/><path d="M140 410C244 410 266 210 370 210C474 210 496 410 600 410C704 410 726 210 830 210C934 210 956 410 1060 410C1164 410 1186 210 1290 210C1394 210 1416 410 1520 410" stroke="#c8f6ff" stroke-width="3.5"/></g>
+<path d="M670 532C750 612 450 612 530 538" fill="none" stroke="#ff7a9c" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round" marker-end="url(#ahp)"/>
+<circle cx="255" cy="310" r="28" fill="url(#gl)"/><circle cx="255" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="255" cy="310" r="7" fill="#9ff0ff"/>
+<circle cx="485" cy="310" r="28" fill="url(#gl)"/><circle cx="485" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="485" cy="310" r="7" fill="#9ff0ff"/>
+<circle cx="715" cy="310" r="28" fill="url(#gl)"/><circle cx="715" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="715" cy="310" r="7" fill="#9ff0ff"/>
+<circle cx="945" cy="310" r="28" fill="url(#gl)"/><circle cx="945" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="945" cy="310" r="7" fill="#9ff0ff"/>
+<circle cx="1175" cy="310" r="28" fill="url(#gl)"/><circle cx="1175" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="1175" cy="310" r="7" fill="#9ff0ff"/>
+<circle cx="1405" cy="310" r="28" fill="url(#gl)"/><circle cx="1405" cy="310" r="15" fill="#0d1233" stroke="#9fb6cc" stroke-width="4"/><circle cx="1405" cy="310" r="7" fill="#9ff0ff"/>
+<ellipse cx="140" cy="450" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M52 410L68 438L94 456L110 480L132 498L154 476L180 466L202 442L228 410Z" fill="url(#rk)"/><path d="M110 480L132 498L154 476L136 440Z" fill="#2a2450"/><path d="M80 440L100 454" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="140" cy="410" rx="88" ry="25" fill="#3d8f6a"/><ellipse cx="140" cy="406" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<g stroke-linejoin="round" stroke-linecap="round"><rect x="100" y="396" width="80" height="10" rx="4" fill="#a4add6"/><path d="M140 300C158 316 160 350 154 380H126C120 350 122 316 140 300Z" fill="#eef1ff"/><circle cx="140" cy="338" r="7" fill="#1d5fa8"/><path d="M126 362L112 386H128ZM154 362L168 386H152Z" fill="#ff8247"/><path d="M114 386V398M166 386V398" stroke="#a4add6" stroke-width="4"/></g>
+<rect x="44" y="480" width="192" height="48" rx="24" fill="#171e50" stroke="#6fe3ff" stroke-width="2"/><circle cx="70" cy="504" r="16" fill="#ff8247"/><text x="70" y="512" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0d1233">1</text><text x="96" y="513" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#eef1ff">註冊／登入</text>
+<ellipse cx="370" cy="250" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M282 210L298 238L324 256L340 280L362 298L384 276L410 266L432 242L458 210Z" fill="url(#rk)"/><path d="M340 280L362 298L384 276L366 240Z" fill="#2a2450"/><path d="M310 240L330 254" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="370" cy="210" rx="88" ry="25" fill="#4e7cc4"/><ellipse cx="370" cy="206" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<rect x="330" y="100" width="80" height="100" rx="12" fill="#eef1ff"/><rect x="352" y="92" width="36" height="16" rx="5" fill="#a4add6"/>
+<rect x="342" y="115" width="18" height="18" rx="4" fill="none" stroke="#4e7cc4" stroke-width="3"/><path d="M368 124h30" stroke="#a4add6" stroke-width="5" stroke-linecap="round"/>
+<rect x="342" y="143" width="18" height="18" rx="4" fill="none" stroke="#4e7cc4" stroke-width="3"/><path d="M368 152h30" stroke="#a4add6" stroke-width="5" stroke-linecap="round"/>
+<rect x="342" y="171" width="18" height="18" rx="4" fill="none" stroke="#4e7cc4" stroke-width="3"/><path d="M368 180h30" stroke="#a4add6" stroke-width="5" stroke-linecap="round"/>
+<path d="M345 123l5 5 9-10" fill="none" stroke="#ff8247" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="238" y="40" width="264" height="48" rx="24" fill="#171e50" stroke="#6fe3ff" stroke-width="2"/><circle cx="264" cy="64" r="16" fill="#ff8247"/><text x="264" y="72" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0d1233">2</text><text x="290" y="73" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#eef1ff">設定目標與燃料值</text>
+<ellipse cx="600" cy="450" rx="120" ry="70" fill="url(#glo)" opacity=".6"/><path d="M512 410L528 438L554 456L570 480L592 498L614 476L640 466L662 442L688 410Z" fill="url(#rk)"/><path d="M570 480L592 498L614 476L596 440Z" fill="#2a2450"/><path d="M540 440L560 454" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="600" cy="410" rx="88" ry="25" fill="#c4561f"/><ellipse cx="600" cy="406" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<rect x="558" y="298" width="84" height="84" rx="16" fill="#eef1ff" stroke="#ff8247" stroke-width="5"/><path d="M578 338l15 16 30-36" fill="none" stroke="#0f9d7a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="480" width="216" height="48" rx="24" fill="#e8541c" stroke="#ffb08a" stroke-width="2"/><circle cx="518" cy="504" r="16" fill="#fbfcff"/><text x="518" y="512" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#c43f0e">3</text><text x="544" y="513" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#fbfcff">每日任務達成</text>
+<ellipse cx="830" cy="250" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M742 210L758 238L784 256L800 280L822 298L844 276L870 266L892 242L918 210Z" fill="url(#rk)"/><path d="M800 280L822 298L844 276L826 240Z" fill="#2a2450"/><path d="M770 240L790 254" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="830" cy="210" rx="88" ry="25" fill="#2f8f9a"/><ellipse cx="830" cy="206" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<rect x="796" y="106" width="68" height="92" rx="14" fill="#eef1ff"/><rect x="806" y="150" width="48" height="40" rx="6" fill="#4fe0b5"/><rect x="816" y="94" width="28" height="14" rx="4" fill="#a4add6"/><path d="M830 116v24M818 128h24" stroke="#ff8247" stroke-width="6" stroke-linecap="round"/>
+<rect x="698" y="40" width="264" height="48" rx="24" fill="#171e50" stroke="#6fe3ff" stroke-width="2"/><circle cx="724" cy="64" r="16" fill="#ff8247"/><text x="724" y="72" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0d1233">4</text><text x="750" y="73" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#eef1ff">獲得任務達成獎勵</text>
+<ellipse cx="1060" cy="450" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M972 410L988 438L1014 456L1030 480L1052 498L1074 476L1100 466L1122 442L1148 410Z" fill="url(#rk)"/><path d="M1030 480L1052 498L1074 476L1056 440Z" fill="#2a2450"/><path d="M1000 440L1020 454" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="1060" cy="410" rx="88" ry="25" fill="#6b5fa8"/><ellipse cx="1060" cy="406" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<path d="M1008 374A52 52 0 0 1 1112 374" fill="none" stroke="#2d3770" stroke-width="16" stroke-linecap="round"/>
+<path d="M1008 374A52 52 0 0 1 1112 374" fill="none" stroke="#4fe0b5" stroke-width="16" stroke-linecap="round"/>
+<path d="M1060 374L1098 348" stroke="#eef1ff" stroke-width="6" stroke-linecap="round"/><circle cx="1060" cy="374" r="9" fill="#ff8247"/>
+<text x="1060" y="306" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#eef1ff">100</text>
+<rect x="942" y="480" width="236" height="48" rx="24" fill="#171e50" stroke="#6fe3ff" stroke-width="2"/><circle cx="968" cy="504" r="16" fill="#ff8247"/><text x="968" y="512" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0d1233">5</text><text x="994" y="513" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#eef1ff">每累積 100 燃料</text>
+<ellipse cx="1290" cy="250" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M1202 210L1218 238L1244 256L1260 280L1282 298L1304 276L1330 266L1352 242L1378 210Z" fill="url(#rk)"/><path d="M1260 280L1282 298L1304 276L1286 240Z" fill="#2a2450"/><path d="M1230 240L1250 254" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="1290" cy="210" rx="88" ry="25" fill="#0f9d7a"/><ellipse cx="1290" cy="206" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<g transform="translate(0 14) rotate(30 1284 150)" stroke-linejoin="round" stroke-linecap="round"><path d="M1284 84C1302 100 1304 134 1298 164H1270C1264 134 1266 100 1284 84Z" fill="#eef1ff"/><circle cx="1284" cy="122" r="7" fill="#1d5fa8"/><path d="M1270 146L1256 170H1272ZM1298 146L1312 170H1296Z" fill="#ff8247"/><path d="M1274 166C1276 184 1282 194 1284 200C1286 194 1292 184 1294 166Z" fill="#ffc24a"/></g>
+<path d="M1338 204V136" stroke="#eef1ff" stroke-width="4"/><path d="M1340 136h30l-8 12 8 12h-30z" fill="#4fe0b5"/>
+<rect x="1134" y="40" width="312" height="48" rx="24" fill="#0f9d7a" stroke="#7ff0cf" stroke-width="2"/><circle cx="1160" cy="64" r="16" fill="#fbfcff"/><text x="1160" y="72" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f9d7a">6</text><text x="1186" y="73" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#fbfcff">火箭前進・解鎖里程碑</text>
+<ellipse cx="1520" cy="450" rx="120" ry="70" fill="url(#gl)" opacity=".6"/><path d="M1432 410L1448 438L1474 456L1490 480L1512 498L1534 476L1560 466L1582 442L1608 410Z" fill="url(#rk)"/><path d="M1490 480L1512 498L1534 476L1516 440Z" fill="#2a2450"/><path d="M1460 440L1480 454" stroke="#6fe3ff" stroke-width="2.5" opacity=".7"/><ellipse cx="1520" cy="410" rx="88" ry="25" fill="#8a6a2a"/><ellipse cx="1520" cy="406" rx="80" ry="18" fill="#ffffff" opacity=".12"/>
+<path d="M1490 306h60v26c0 22-14 36-30 36s-30-14-30-36z" fill="#ffc24a"/><path d="M1490 314h-14c0 20 10 28 20 30M1550 314h14c0 20-10 28-20 30" fill="none" stroke="#ffc24a" stroke-width="6"/><rect x="1514" y="366" width="12" height="18" fill="#e0a12e"/><rect x="1496" y="382" width="48" height="12" rx="3" fill="#e0a12e"/><circle cx="1520" cy="328" r="7" fill="#c43f0e"/>
+<g transform="translate(1578 376)"><circle r="16" fill="none" stroke="#a4add6" stroke-width="8" stroke-dasharray="7 5"/><circle r="7" fill="#a4add6"/></g>
+<rect x="1352" y="480" width="288" height="48" rx="24" fill="#171e50" stroke="#6fe3ff" stroke-width="2"/><circle cx="1378" cy="504" r="16" fill="#ff8247"/><text x="1378" y="512" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#0d1233">7</text><text x="1404" y="513" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#eef1ff">每週排行・兌換零件</text>
+<text x="600" y="634" text-anchor="middle" font-family="Noto Sans TC, Arial, sans-serif" font-size="24" font-weight="700" fill="#ff7a9c">否：沒達成每日基礎任務，會依照飛行距離決定火箭狀態</text>
+</svg>
+<p class="pg">7</p>
+<aside class="notes">參考 Noctra 的 Flowchart，改成遊戲地圖風格：發光航道以相等間距串起七座浮空島，照編號 1→7 走。重點在粉紅虛線「否」：沒達成每日基礎任務時，會依照目前的飛行距離決定火箭狀態，之後回到第 3 站完成任務就能接著飛。</aside>
+</section>
+<section id="colors">
+<p class="eyebrow">PART B · 03 設計系統</p>
+<h2 class="t">色彩：星空藍打底，橘色只留給行動</h2>
+<div style="display:flex;gap:56px;margin-top:40px">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:780px">
+<div class="sw"><div class="chip" style="background:#e9eefc"></div><p><b>60%</b> 背景</p><p class="hex">#E9EEFC / 夜 #0D1233</p></div>
+<div class="sw"><div class="chip" style="background:#141a3d"></div><p><b>30%</b> 文字・卡片</p><p class="hex">#141A3D / #FFFFFF</p></div>
+<div class="sw"><div class="chip" style="background:#e8541c"></div><p><b>10%</b> 行動橘</p><p class="hex">#E8541C</p></div>
+<div class="sw"><div class="chip" style="background:#0f9d7a"></div><p>燃料綠（進度）</p><p class="hex">#0F9D7A</p></div>
+<div class="sw"><div class="chip" style="background:#56608a"></div><p>次要文字</p><p class="hex">#56608A</p></div>
+<div class="sw"><div class="chip" style="background:#d6336c"></div><p>錯誤</p><p class="hex">#D6336C</p></div>
+</div>
+<div style="flex:1">
+<table class="tb" style="margin-top:0">
+<tr><th>組合（WCAG AA 4.5:1）</th><th>對比</th></tr>
+<tr><td>主文字 #141A3D／背景</td><td><span class="ok">14.5:1 通過</span></td></tr>
+<tr><td>次要文字 #56608A／背景</td><td><span class="ok">5.3:1 通過</span></td></tr>
+<tr><td>錯誤紅／白底</td><td><span class="ok">4.6:1 通過</span></td></tr>
+<tr><td>白字／橘 #E8541C</td><td><span class="no">3.7:1 未達</span></td></tr>
+<tr><td>白字／深橘 #C43F0E</td><td><span class="ok">5.2:1 通過</span></td></tr>
+</table>
+<p class="lede" style="font-size:26px">為什麼：寫實太空照片偏冷，橘色對應火焰與推進，一眼就找到按鈕。另支援深色模式。</p>
+</div>
+</div>
+<p class="pg">8</p>
+<aside class="notes">色票直接取自 index.html 開頭的 :root CSS 變數（取代 Figma Styles 截圖）。白字配 #E8541C 只有 3.7:1，按鈕文字 17px 不算大字，是之後要修的地方（見設計原則檢查）。</aside>
+</section>
+<section id="typecomp">
+<p class="eyebrow">PART B · 03 設計系統</p>
+<h2 class="t">字體、間距與元件：同一套規則用到底</h2>
+<div class="cards c3" style="margin-top:40px">
+<div class="card"><p class="k">字體</p><h3>Noto Sans TC</h3><p>標題 2–3.2rem・800<br>小標 1.4–2.2rem<br>內文 1rem・行高 1.6<br>說明 0.85rem</p></div>
+<div class="card"><p class="k">間距與圓角</p><h3>以 4 的倍數為主</h3><p>8・12・16・20・24・28<br>區塊上下 88px<br>圓角 12（按鈕）／20（卡片）／膠囊</p></div>
+<div class="card"><p class="k">元件狀態</p><h3>預設・hover・focus</h3><p>hover 加深為 #C43F0E 並上移 2px；鍵盤 focus 一律 3px 橘色外框。</p></div>
+</div>
+<div style="display:flex;gap:28px;align-items:center;margin-top:36px;flex-wrap:wrap">
+<span class="btnp">開始今天的任務</span>
+<span class="btns">選擇此方案</span>
+<span class="pill on">動手試試</span>
+<span class="pill">常見問題</span>
+<span class="inp" style="width:360px">you@example.com</span>
+</div>
+<p class="pg">9</p>
+<aside class="notes">規則直接寫在 CSS 裡（:root 變數與共用 class），不是另做規範圖。誠實說明：間距還有少數 10、14、22px 沒統一，列為待整理。下面這排是按鈕、膠囊導覽、輸入框的實際樣式。</aside>
+</section>
+<section id="stage1">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 1／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">1</span>企劃與架構</h2>
+<p class="lede">從企劃初稿出發：先寫下「任務即燃料」的概念與七大系統，再整理出網站架構與待補項目。</p>
+<div class="slots">
+<div class="slotbox step fragment" data-fragment-index="1" style="box-shadow:none"><img class="slot" src="img/472be29d.png" alt="專題企劃初稿：用達成任務作為燃料的火箭，以飛行距離量化自律或自訂目標的達成率。左側是要解決的問題、方法與「做任務 → 火箭飛 → 拿獎勵 → 和朋友一起更想做任務」的循環；右側列出動力系統、飛行距離、阻力系統、座駕改裝、星際艦隊、各種榜單、玩家對抗七項" style="width:808px;height:470px"><p class="cap">附圖 1：專題企劃初稿</p></div>
+<div class="slotbox step fragment" data-fragment-index="2" style="box-shadow:none"><img class="slot" src="img/278c7b20.png" alt="推進號網頁設計分類與可新增項目：網站架構圖，左邊是目前的單頁架構（主視覺輪播、分區導覽列、功能介紹、怎麼開始、動手試試四個示範、心得、方案、常見問題、頁尾、登入彈窗），右邊是建議補完後的架構，以虛線框標出可新增的忘記密碼、結帳、條款與 App 內頁" style="width:808px;height:470px"><p class="cap">附圖 2：網頁設計分類圖｜網站架構</p></div>
+</div>
+<p class="pg">10</p>
+<aside class="notes">第一版就決定用火箭當主視覺，讓人一進來就知道是「發射」的感覺。左圖是最早的企劃初稿：問題、方法與七大系統；右圖是依當時網頁整理的設計分類圖，這裡只放最上方的「網站架構」，完整圖還有各區塊的現有／可新增／待修正清單。簡報時先出現左圖，按一下再出現右圖。</aside>
+</section>
+<section id="stage2">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 2／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">2</span>主視覺改成航道</h2>
+<p class="lede">單一火箭 → 從地球出發的螺旋航道＋「新的起點」星圖；最後航道收進「飛行進度」，和每日燃料清單並排。</p>
+<div class="slots">
+<div class="slotbox step fragment" data-fragment-index="1" style="box-shadow:none"><img class="slot" src="img/c6e4dd28.webp" alt="航道版登入頁的主視覺：標題「每完成一件事，都會離目標更進一步。」下方由左至右是火箭升空照片 → 「新的起點」星圖 → 從地球出發的螺旋航道，標示下一站海王星還差 2,740 公里；最下方是本週飛行距離 12,480 公里、燃料 82% 與已獲得裝扮" style="width:808px;height:470px"><p class="cap">附圖 1：航道版登入頁（升空照片 → 新的起點 → 螺旋航道）</p></div>
+<div class="slotbox step fragment" data-fragment-index="2" style="box-shadow:none"><img class="slot" src="img/879c0fa3.png" alt="現在的網站畫面：左邊是「01 自訂目標」燃料清單，運動、讀書、早睡、喝水、冥想各有燃料值，下方是今日燃料 0／100 和新增目標欄；右邊是「02 飛行進度」，太空窗景上顯示航程第 80 天、7460 公里、已飛過天王星下一站海王星，以及從地球到海王星的直線航道和本週完成率 72%" style="width:808px;height:470px"><p class="cap">附圖 2：現在的版本（航道收進飛行進度區）</p></div>
+</div>
+<p class="pg">11</p>
+<aside class="notes">為什麼：讓人知道起點和終點。只有火箭看不出要飛去哪、現在在哪。左圖是加入航道後的登入頁：升空照片、新的起點星圖和螺旋航道把「從哪出發、飛到哪」講清楚；右圖是現在的版本：航道改成一條從地球到海王星的直線，放在「飛行進度」區，旁邊就是每日燃料清單，勾一項就看得到火箭往前。簡報時先出現左圖，按一下再出現右圖。</aside>
+</section>
+<section id="stage3">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 3／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">3</span>互動整合</h2>
+<p class="lede">補給站三個分頁：左邊電腦版、右邊手機版，各用一種 RWD 模式。</p>
+<div class="demo">
+<div class="lap rise d1">
+<div class="scr">
+<p class="boot">火箭補給站</p>
+<img class="fragment" data-fragment-index="1" src="img/0079226c.webp" alt="電腦版的 7 號機庫：併入火箭補給站，成為和自律任務板、發射任務並列的第三個分頁；中間是 3D 火箭，兩側黃色機械臂，左邊零件欄、右邊目前改裝清單" style="width:1030px;height:612px;object-fit:contain;background:#0d1233">
+<img class="fragment" data-fragment-index="2" src="img/7af0df6c.png" alt="火箭補給站的自律任務板分頁：今日任務 0／5、累計任務 5、燃料點數 1,500，第 1 階月球進度條已滿 1,500／1,500；六階門檻表中第 1 階月球已解鎖可出發，下方是運動、閱讀、喝水、早睡、整理桌面五項任務和新增欄" style="width:1030px;height:612px;object-fit:contain;background:#0d1233">
+<img class="fragment" data-fragment-index="3" src="img/a930f584.png" alt="火箭補給站的發射任務分頁：遊戲開場畫面「第 1 站：前往月球」，說明駕駛晨曦號收集引擎、機身、尾翼、鼻錐各 4 個，有「開始任務」和「到機庫改裝」兩個按鈕；右上角燃料點數 1,500、已完成任務 5 件" style="width:1030px;height:612px;object-fit:contain;background:#0d1233">
+</div>
+</div>
+<div class="rwd">
+<div class="rwdg fragment" data-fragment-index="1">
+<div class="phone"><img src="img/a2a6213f.jpg" alt="手機版的 7 號機庫：上方是火箭型號與配置選單，中間是 3D 火箭與兩側黃色機械臂，下方才是零件分類與零件卡"></div>
+<div class="rwdt"><p class="rwtab"><span class="rwn">1</span>7 號機庫｜手機版 390px</p><h3>版面重排</h3><p class="rwen">Layout Shifter</p><p>桌機三欄：零件｜火箭｜清單。≤ 800px 改成一欄，火箭排第一，零件、清單往下。</p><p class="rwwhy">為什麼：火箭是主角，手機先看到它再挑零件。</p></div>
+</div>
+<div class="rwdg fragment" data-fragment-index="2">
+<div class="phone"><img src="img/56b8fe2d.jpg" alt="手機版的自律任務板：今日任務 5／5、燃料點數 1,500，第 1 階月球進度條已滿，六階門檻表與五項已完成任務直排成一欄"></div>
+<div class="rwdt"><p class="rwtab"><span class="rwn">2</span>自律任務板｜手機版 390px</p><h3>小幅微調</h3><p class="rwen">Tiny Tweaks</p><p>本來就是單欄，手機只放滿寬度；≤ 420px 門檻表字級和內距縮小。</p><p class="rwwhy">為什麼：清單一欄最好讀，只要讓表格不爆版。</p></div>
+</div>
+<div class="rwdg fragment" data-fragment-index="3">
+<div class="phone"><img src="img/ed6b4831.jpg" alt="手機版的發射任務：上方是引擎、機身、尾翼、鼻錐收集進度，中間是第 1 站前往月球的遊戲畫面，下方多了兩顆大大的左右方向按鈕"></div>
+<div class="rwdt"><p class="rwtab"><span class="rwn">3</span>發射任務｜手機版 390px</p><h3>流體縮放＋觸控鍵</h3><p class="rwen">Mostly Fluid</p><p>遊戲畫面等比縮放；觸控裝置或 ≤ 600px 出現左右大按鈕，隱藏鍵盤提示。</p><p class="rwwhy">為什麼：手機沒有鍵盤，用大按鈕才玩得動。</p></div>
+</div>
+</div>
+</div>
+<p class="pg">12</p>
+<aside class="notes">為什麼：先做任務才有燃料，所以任務看板放第一；7 號機庫改裝台也併進補給站，成為第三個分頁。共 3 次點擊，每一下左邊換電腦版畫面、右邊同時出現同一頁的手機版與 RWD 模式：第 1 下 7 號機庫——版面重排 Layout Shifter，桌機三欄，800px 以下變一欄、火箭排第一；第 2 下自律任務板——小幅微調 Tiny Tweaks，本來就是單欄，420px 以下門檻表縮字；第 3 下發射任務——流體縮放 Mostly Fluid，畫面等比縮放，觸控裝置或 600px 以下多出左右大按鈕。手機截圖是 390px 寬的實際畫面。</aside>
+</section>
+<section id="stage4">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 4／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">4</span>品牌 Logo</h2>
+<p class="lede">用太空英文字發想，定名「ORVECT」：ORBIT（軌道）＋VECTOR（向量）。</p>
+<div class="slots">
+<div class="slotbox step fragment" data-fragment-index="1" style="box-shadow:none"><img class="slot" src="img/2bc758c2.jpg" alt="手繪草稿：白紙上的黑色線稿，一顆地球被虛線軌道環繞，軌道延伸出去，右上方一枚火箭沿著虛線飛離，四周點綴星星" style="width:808px;height:470px"><p class="cap">附圖 1：手繪草稿｜地球、虛線軌道、火箭沿軌道飛出</p></div>
+<div class="slotbox step fragment" data-fragment-index="2" style="box-shadow:none"><img class="slot" src="img/d645e608.png" alt="定稿 ORVECT 標誌卡：左邊上方是黃色字標 ORVECT，下方黑底方塊裡是黃色取景框，框內黃色星球被軌道環繞，一枚火箭衝出軌道；右邊說明 ORVECT 由 ORBIT（軌道）與 VECTOR（向量）組成：火箭先進入軌道累積速度，再朝選定方向點火脱離軌道，就像自律先穩住、再推進" style="width:808px;height:470px;border:none;background:none;border-radius:0"><p class="cap">附圖 2：定稿 ORVECT｜先穩住（ORBIT），再推進（VECTOR）</p></div>
+</div>
+<p class="pg">13</p>
+<aside class="notes">說明發想過程：從太空英文字延伸，最後選定黃色取景框版本，名字叫 ORVECT。左圖是手繪草稿：地球、一圈虛線軌道，火箭沿著軌道飛出去，代表「每天的小事慢慢形成軌道」。右圖是定稿：把草稿的星球、軌道、火箭簡化成單色圖形，外面加上取景框，名字 ORVECT 是 ORBIT（軌道）加 VECTOR（向量）：火箭先進入軌道一圈圈累積速度，時機成熟再朝選定的方向點火飛出去，就像自律先穩住、再推進。品牌色是推進黃 #FFD60A、深空炭 #2B2B2B、夜幕黑 #1E1E1E。簡報時先出現左圖，按一下再出現右圖。</aside>
+</section>
+<section id="stage6">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 5／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">5</span>規則定案</h2>
+<p class="lede">每日目標 100 燃料，燃料絕對累積，100 天抵達海王星。</p>
+<div class="slots">
+<div class="slotbox step fragment" data-fragment-index="1" style="box-shadow:none"><img class="slot" src="img/a1e10dbc.png" alt="航道節點設計表：每一站的距離比前一站多一點，呈現 1：1.5：2：2.5：3：3.5 的等差級數。七個節點依序是地球 0%、月球 7%、火星 18%、木星 33%、土星 52%、天王星 74%、海王星 100%，區間跨度從 +7% 遞增到 +26%，換算成 100 公里目標分別是 0、7、18、33、52、74、100 公里" style="width:808px;height:530px;border:none;background:none;border-radius:0"><p class="cap">附圖 1：航道節點｜每站間距等差遞增（1：1.5：2：2.5：3：3.5）</p></div>
+<div class="slotbox step fragment" data-fragment-index="2" style="box-shadow:none"><img class="slot" src="img/dc86d5f3.png" alt="飛行進度畫面：航程第 80 天、計劃 100 天，預計第 105 天抵達海王星（比計劃晚 5 天）；累積 7530 公里，今天推進 70／100 公里，已飛過天王星、下一站海王星還有 2470 公里；下方是地球到海王星的直線航道、本週完成率 82% 和已獲得裝扮" style="width:808px;height:530px;border:none;background:none;border-radius:0"><p class="cap">附圖 2：飛行進度｜1 點燃料＝1 公里，每天上限 100 公里</p></div>
+</div>
+<p class="pg">14</p>
+<aside class="notes">為什麼：避免多加目標反而飛得比較少。左圖是航道節點的設計邏輯：每一站比前一站遠一點（1：1.5：2：2.5：3：3.5 的等差級數），越往外太空越遙遠，前期又不會太擠；地球 0%、月球 7%、火星 18%、木星 33%、土星 52%、天王星 74%、海王星 100%。右圖是套用規則後的飛行進度：燃料絕對累積，1 點推進 1 公里，每天最多 100 公里，所以每天加滿 100 天就能抵達海王星；沒加滿就會像畫面這樣顯示「預計第 105 天抵達，比計劃晚 5 天」。簡報時先出現左圖，按一下再出現右圖。</aside>
+</section>
+<section id="stage7">
+<p class="eyebrow">PART B · 04 主要頁面｜各階段網頁調整 6／6</p>
+<h2 class="t"><span class="num" style="margin:0 20px 0 0;vertical-align:middle">6</span>程式簡化：首頁到功能介紹</h2>
+<p class="lede">HTML 搭骨架 → CSS 擺位置、定外觀 → JS 換 class 讓它動。</p>
+<div class="codestage rise d1">
+<div class="cs">
+<h3 class="csh"><b>01</b>主視覺 Header<span>三張背景＋三組標題，每 6 秒輪流淡入</span></h3>
+<div class="csrow">
+<div class="csl">
+<div class="mk" role="img" aria-label="主視覺畫面示意：header 裡左上 .logo、nav.hnav，右上按鈕；中間偏左是 .slide.on 標題加按鈕，另外 2 組藏著；底部中間 .dots 三個圓點；三張 .bgl 背景圖疊在一起鋪滿整個 header">
+<div class="ar" style="left:18px;top:18px;right:18px;bottom:18px;border:2px solid #4a3a5c;background:#1d1532"></div>
+<div class="ar" style="left:40px;top:62px;right:40px;bottom:46px;border:2px dashed #ff8247"></div>
+<div class="bx" style="left:34px;top:32px;width:120px;height:50px">.logo</div>
+<div class="bx" style="left:172px;top:32px;width:200px;height:50px">nav.hnav</div>
+<div class="bx" style="right:34px;top:32px;width:160px;height:50px">右上按鈕</div>
+<div class="bx" style="left:72px;top:200px;width:320px;height:124px">.slide.on<small>標題＋按鈕（另 2 組藏著）</small></div>
+<p class="lb" style="right:58px;top:294px">.bgl × 3<br><small>背景圖疊在一起</small></p>
+<div class="bx" style="left:220px;bottom:24px;width:200px;height:48px">.dots ● ● ●</div>
+</div>
+<p class="mkcap">盒子都用 <b>position:absolute</b> 疊在 header 上，再用 top／left／bottom 指定位置。</p>
+</div>
+<div class="csr"><img src="img/72685106.png" alt="主視覺程式碼：HTML 簡化列出 header.top.bn 裡三個 .bgl、logo、hnav、三組 .slide 和 .dots；CSS 重點是 .bgl 與 .slide 平常 opacity 0，加上 .on 才出現；JS 每 6 秒把目前那張的 on 拿掉、加到下一張，淡入淡出由 CSS transition 完成"></div>
+</div>
+</div>
+<div class="cs fragment" data-fragment-index="1">
+<h3 class="csh"><b>02</b>分區導覽列<span>捲動時黏在頂端，星球從選單後面飛過</span></h3>
+<div class="csrow">
+<div class="csl">
+<div class="mk" role="img" aria-label="分區導覽列畫面示意：nav.secnav 用 sticky 黏在頂端；後層 .planet-run 有星球和星海，星球沿虛線從左往右飛；前層是 5 個選項的膠囊選單，星球從選單背後飛過">
+<p class="lb" style="left:34px;top:26px;color:#eef1ff;text-align:left">nav.secnav（sticky）</p>
+<div class="ar" style="left:24px;top:70px;right:24px;bottom:24px;border:2px dashed #6f8cff"></div>
+<div class="ar" style="left:44px;top:96px;right:44px;bottom:44px;border:2px dashed #ffd60a;background:rgba(255,214,10,.06)"></div>
+<svg style="position:absolute;left:44px;top:96px" width="546" height="270" viewBox="0 0 546 270" aria-hidden="true">
+<path d="M40 150C150 70 360 70 500 150" fill="none" stroke="#ffd60a" stroke-width="3" stroke-dasharray="10 10"/>
+<path d="M486 134l16 17-22 6" fill="none" stroke="#ffd60a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="140" r="38" fill="#1f6fd1" stroke="#ff8247" stroke-width="3"/>
+<path d="M36 124c8-10 22-10 28-2 4 6-2 12 4 18 5 5 2 12-6 12-8 0-10 8-16 6-8-3-14-14-12-22 0-5 0-8 2-12z" fill="#2fbf71"/><path d="M70 150c6-2 12 4 10 10-3 6-10 4-12 0-2-4-2-8 2-10z" fill="#2fbf71"/>
+<circle cx="452" cy="104" r="20" fill="#a4add6"/><circle cx="446" cy="98" r="4" fill="#7c86b8"/>
+<g fill="#eef1ff"><circle cx="150" cy="40" r="3"/><circle cx="300" cy="30" r="2.5"/><circle cx="400" cy="230" r="3"/><circle cx="210" cy="240" r="2.5"/><circle cx="500" cy="40" r="2"/></g>
+</svg>
+<div class="bx" style="left:150px;top:196px;width:340px;height:72px;border-radius:999px;border-style:solid;background:#1f2a7a;color:#eef1ff">a × 5 選項（前層）</div>
+<p class="lb y" style="left:0;right:0;bottom:62px">.planet-run　星球＋星海（後層）</p>
+</div>
+<p class="mkcap">兩層疊放：<b>z-index</b> 小的星球在後、選單在前，所以星球看起來是從選單「背後」飛過。</p>
+</div>
+<div class="csr"><img src="img/a23757d0.png" alt="分區導覽列程式碼：HTML 簡化列出 .planet-run 裡 6 顆星球圖片和 5 個連結；CSS 重點是 .secnav 用 position sticky、.planet-run 用 z-index 0 放在後層，星球用 planetFly 動畫依 --i 輪流；JS 是 rubberseg.js 讓橘色滑塊彈到點選的選項，星球飛行只靠 CSS animation"></div>
+</div>
+</div>
+<div class="cs fragment" data-fragment-index="2">
+<h3 class="csh"><b>03</b>功能介紹 #features<span>四張卡片疊在一起，每 4 秒像翻書一樣翻到下一張</span></h3>
+<div class="csrow">
+<div class="csl">
+<div class="mk" role="img" aria-label="功能介紹畫面示意：上方 .hd 標題 h2；中間 a.bc 四張卡片疊在同一格，最上面那張可見；下方 .deck-ctl 左右箭頭和四個圓點；整區背景是 .lf-bg canvas 光束">
+<div class="ar" style="left:22px;top:22px;right:22px;bottom:22px;border:2px dashed #ffd60a;background:#1a1d3a"></div>
+<div class="bx" style="left:150px;top:44px;width:334px;height:58px">.hd　標題 h2</div>
+<div class="bx" style="left:216px;top:146px;width:220px;height:170px;background:#1d1532;opacity:.5"></div>
+<div class="bx" style="left:208px;top:138px;width:220px;height:170px;background:#1d1532;opacity:.75"></div>
+<div class="bx" style="left:200px;top:130px;width:220px;height:170px;background:#2a1b36">a.bc × 4<small>疊在同一格<br>最上面那張可見</small></div>
+<div class="bx" style="left:150px;bottom:40px;width:300px;height:52px">.deck-ctl　‹ ● ● ● ● ›</div>
+<p class="lb y" style="right:36px;bottom:36px">.lf-bg<br><small>canvas 光束</small></p>
+</div>
+<p class="mkcap">四張卡用 <b>grid-area:1/1</b> 擺進同一格疊起來，用 <b>data-pos</b> 決定誰在最上面。</p>
+</div>
+<div class="csr"><img src="img/a9e51278.png" alt="功能介紹程式碼：HTML 簡化列出 .deck 裡四個 .bc 用 data-pos 0 到 3 排順序；CSS 重點是 .deck 用 grid、.bc 都放 grid-area 1/1，data-pos 決定誰在最上面，加上 turn 就往左翻過去；JS 每 4 秒讓最上面那張加上 turn，翻完拿掉 turn 並把所有卡的 data-pos 往前遞補，lightfall.js 畫落下的光束"></div>
+</div>
+</div>
+</div>
+<p class="pg">15</p>
+<aside class="notes">這頁把 index.html 最上面三個區塊（主視覺、分區導覽列、功能介紹）的程式碼拿掉裝飾，只留骨架，說明「誰負責什麼」。左邊放大的畫面示意先講盒子怎麼擺，右邊再對照 HTML、CSS、JS。三個區塊都用同一招：JS 只負責加上或拿掉 .on、.turn 這類 class，真正的淡入、翻頁效果都寫在 CSS。簡報時先出現 01 主視覺，按一下換 02 分區導覽列，再按一下換 03 功能介紹。</aside>
+</section>
+<section id="home">
+<p class="eyebrow">PART B · 04 主要頁面｜首頁</p>
+<h2 class="t">首屏只做一件事：開始今天的任務</h2>
+<div class="row" style="align-items:center;gap:56px">
+<img class="shot rise" src="img/252dcda4.webp" alt="推進號首頁首屏：太空站窗景背景，標語「每天全勤 100 公里，100 天飛到海王星」，下方橘色主要按鈕「先試玩看看」與文字連結「免費建立帳號」；左上角 Logo 與關於我們、聯絡資訊、實機預覽，右上角登入／註冊按鈕" style="width:1040px;height:404px">
+<div class="anns" style="gap:40px">
+<div class="ann rise" style="border-left-width:8px;padding-left:28px;animation-delay:.5s"><h3 style="font-size:34px;margin-bottom:10px">唯一的橘色主要按鈕</h3><p style="font-size:28px">標語下只有一顆「先試玩看看」，「免費建立帳號」降為文字連結。<span class="why">依據：希克定律（Hick's Law），選項越少決定越快。</span></p></div>
+<div class="ann rise" style="border-left-width:8px;padding-left:28px;animation-delay:1.1s"><h3 style="font-size:34px;margin-bottom:10px">照片加深色漸層遮罩</h3><p style="font-size:28px">寫實照片上的白字仍看得清楚。<span class="why">依據：可讀性與對比（Readability &amp; Contrast）。</span></p></div>
+<div class="ann rise" style="border-left-width:8px;padding-left:28px;animation-delay:1.7s"><h3 style="font-size:34px;margin-bottom:10px">登入、選單固定在右上角</h3><p style="font-size:28px">放在使用者習慣找的位置。<span class="why">依據：雅各布定律（Jakob's Law）。</span></p></div>
+</div>
+</div>
+<p class="pg">16</p>
+<aside class="notes">每個標註都是「決策＋理由＋依據」。進入這頁時截圖先出現，三條標註再由上到下依序浮現。輪播有三張，每張只有一個按鈕。</aside>
+</section>
+<section id="tasks">
+<p class="eyebrow">PART B · 04 主要頁面｜自訂目標</p>
+<h2 class="t">勾選一次，燃料馬上加上去</h2>
+<div class="row" style="align-items:center;justify-content:center;gap:64px">
+<img class="cut" src="img/255f3b33.png" alt="自訂目標區塊「今天要補哪些燃料？」：五個目標，運動 30 分鐘與讀書 1 小時已勾選，晚上 11 點前睡覺、喝 2000 ml 的水、冥想 10 分鐘未勾選，各標燃料值；今日燃料 70 / 100 的綠色進度條，下方是新增目標欄位、燃料值與橘色新增按鈕" style="width:511px;height:600px">
+<div class="anns" style="flex:none;width:900px;gap:40px">
+<div class="ann" style="border-left-width:8px;padding-left:28px"><h3 style="font-size:34px;margin-bottom:10px">主要行動是「勾選完成」</h3><p style="font-size:28px">整列都能點，手機上也好按。<span class="why">依據：費茲定律（Fitts's Law）。</span></p></div>
+<div class="ann" style="border-left-width:8px;padding-left:28px"><h3 style="font-size:34px;margin-bottom:10px">先標出回報「+30 燃料」</h3><p style="font-size:28px">行動前就知道值多少。<span class="why">依據：尼爾森原則 #1 系統狀態可見（Visibility of System Status）。</span></p></div>
+<div class="ann" style="border-left-width:8px;padding-left:28px"><h3 style="font-size:34px;margin-bottom:10px">用真實目標測邊界</h3><p style="font-size:28px">長名稱「晚上 11 點前睡覺」、新增時空白欄位都檢查過。</p></div>
+</div>
+</div>
+<p class="pg">17</p>
+<aside class="notes">現場示範時從這裡勾兩項，讓大家看今日燃料數字變化。</aside>
+</section>
+<section id="secondary">
+<p class="eyebrow">PART B · 05 次頁</p>
+<h2 class="t">好友排行與<b>團隊</b>排行：一個人飛，也一起飛</h2>
+<div class="row" style="gap:20px;align-items:center">
+<div style="flex:1;display:flex;flex-direction:column">
+<img class="cut" src="img/63751d06.png" alt="好友排行：土星聯盟，前 5 名可晉升到天王星聯盟，剩 3 天；列出小晴、你的火箭、阿哲、若彤、小安等人的本週公里數，第 5 名下方是「晉升區」分隔線" style="width:736px;height:474px">
+<p class="cap">好友排行：清楚標出「▲ 晉升區 ▲」和剩餘天數</p>
+</div>
+<div class="rise d2" style="flex:none;width:168px;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:44px">
+<div style="width:96px;height:96px;border-radius:50%;background:#ff8247;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(255,130,71,.18)">
+<svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#0d1233" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+</div>
+<p style="margin:0;font-size:26px;line-height:1.35;color:#eef1ff;text-align:center;font-weight:700">同一筆公里數</p>
+<p style="margin:0;font-size:24px;line-height:1.4;color:#b9c0e4;text-align:center">個人排名<br>＋<br>團隊進度<br>同時累積</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column">
+<img class="cut" src="img/811ee2d1.png" alt="團隊排行：本週各隊累積飛行距離，剩 3 天；推進小隊本週團隊獎勵進度 1989／2400 公里，星塵噴漆與團隊徽章已達成、彗星尾焰還差 411 公里，下方列出隊員貢獻和四支隊伍名次，推進小隊排第 2" style="width:736px;height:474px">
+<p class="cap">團隊排行：獎勵進度條標出已達成和還差多少</p>
+</div>
+</div>
+<p class="pg">18</p>
+<aside class="notes">左邊是個人的好友排行：聯盟制，前 5 名晉升，剩幾天一眼就看到。右邊是團隊排行：全隊一起累積公里數，獎勵門檻 960、1680、2400 公里，達成就打勾，還差多少直接寫出來，下面再列出每個人的貢獻和各隊名次。中間的連結點出兩者的關係：同一筆飛行公里數，會同時算進個人排名和團隊進度，自己飛也是在幫隊伍飛。其他次頁還有：怎麼開始三步驟、使用者心得（示意）、方案、常見問題、服務條款與隱私權政策。</aside>
+</section>
+<section id="states">
+<p class="eyebrow">PART B · 05 狀態頁</p>
+<h2 class="t">出狀況時，畫面要說清楚怎麼辦</h2>
+<div class="row" style="justify-content:center;align-items:flex-start;gap:64px">
+<img class="cut" src="img/15fd70ef.png" alt="深色模式的登入視窗錯誤狀態：電子郵件欄位下方紅字「電子郵件格式不正確，請檢查後重新輸入。」，下方是發射登入按鈕與 Google、Apple 登入" style="width:440px;height:631px">
+<div class="anns" style="flex:none;width:900px;gap:18px">
+<div class="card" style="padding:20px 24px"><p class="k">錯誤狀態</p><p>Email 格式錯誤送出時出現。紅字同時說「發生什麼」和「請檢查後重新輸入」。</p></div>
+<div class="card" style="padding:20px 24px"><p class="k">部分資料狀態</p><p>團隊獎勵 37,810／50,000 公里，直接寫「還差 12,190 公里」，下一步很明確。</p></div>
+<div class="card" style="padding:20px 24px"><p class="k">漏打卡狀態</p><p>忘記打卡火箭不後退，只是當天沒補到燃料，隔天接著飛。</p></div>
+<div class="card" style="padding:20px 24px"><p class="k">成功狀態</p><p>登入後顯示「登入成功，歡迎回到發射台」並叫出名字；訂閱電子報也會回覆「訂閱成功」。</p></div>
+</div>
+</div>
+<p class="pg">19</p>
+<aside class="notes">第 4 項是成功狀態：做對了也要給回饋，登入成功會叫出使用者的名字，訂閱成功會說下次更新寄到哪裡。還沒做的：新帳號 0 公里的空狀態、資料載入中的畫面，列在未來目標。</aside>
+</section>
+<section id="rwdlogic">
+<p class="eyebrow">PART B · 06 響應式設計</p>
+<h2 class="t">Desktop First，五個斷點往下拆</h2>
+<div style="display:flex;gap:56px;margin-top:40px">
+<div style="flex:1">
+<div class="tbx">
+<div class="tbh"><span>斷點</span><span>改變</span></div>
+<div class="tbr brk fragment" data-fragment-index="1"><span>≥ 1000px 桌機</span><span>動手試試左右兩欄，飛行進度固定在右側；好友、團隊排行並排</span></div>
+<div class="tbr brk fragment" data-fragment-index="2"><span>≤ 820px</span><span>步驟改 2 欄，評價、常見問題改 1 欄；方案卡縮字仍三欄並排；頁尾連結改 2 欄</span></div>
+<div class="tbr brk fragment" data-fragment-index="3"><span>≤ 700px</span><span>方案卡改成單欄直排，字級放大回來</span></div>
+<div class="tbr brk fragment" data-fragment-index="4"><span>≤ 600px</span><span>上方導覽和登入鈕收進選單按鈕；飛行進度改直向，路線只標目前站和下一站</span></div>
+<div class="tbr brk fragment" data-fragment-index="5"><span>≤ 520px</span><span>步驟改 1 欄；功能卡插圖和文字改上下排</span></div>
+<div class="tbr brk fragment" data-fragment-index="6"><span>≤ 480px</span><span>步驟卡縮小內距與字級</span></div>
+</div>
+<p class="lede" style="font-size:26px;margin-top:28px">為什麼 Desktop First：先把桌機的雙欄動手試試做完整，再往下拆。分區導覽在窄螢幕可以左右滑動，≤ 460px 時右側淡出，提示後面還有。</p>
+</div>
+</div>
+<p class="pg">20</p>
+<aside class="notes">依 12 月 11 日最新版網站整理。CSS 大多是 max-width 媒體查詢，所以是 Desktop First；1000px 則是用 min-width，在大螢幕把動手試試排成兩欄。簡報時每按一下出現一個斷點，從最寬的桌機一路往窄講，目前講到的那列會亮起；講過的變淡。也處理了 iPhone 瀏海的 safe-area 與「減少動態效果」設定。</aside>
+</section>
+<section id="nielsen">
+<p class="eyebrow">PART B · 07 設計原則檢查</p>
+<h2 class="t">用 Nielsen 原則檢查自己的網頁</h2>
+<div class="cards c3" style="margin-top:36px">
+<div class="card"><p class="k">#1 系統狀態可見</p><h3 class="ok">符合</h3><p>今日燃料、累積距離、剩餘公里數都會即時更新。</p></div>
+<div class="card"><p class="k">#9 協助辨識與修正錯誤</p><h3 class="ok">符合</h3><p>Email 錯誤時說明原因與修正方式；漏打卡火箭不後退。</p></div>
+<div class="card"><p class="k">#3 使用者控制與自由</p><h3 class="ok">符合</h3><p>動手試試可以「重設示範」；忘記密碼可「返回登入」；背景輪播可以暫停。</p></div>
+</div>
+<div class="cards c2" style="margin-top:24px">
+<div class="card soft"><p class="k">&nbsp;UX · 馮雷斯托夫效應</p><p>方案頁中間「最多人選擇」最高、加橘框，最容易被記住。</p></div>
+<div class="card soft"><p class="k">UX · 目標漸近效應</p><p>團隊獎勵進度條越接近 50,000 公里，越想補完最後一段。</p></div>
+</div>
+<p class="pg">21</p>
+<aside class="notes">第三張是 #3 使用者控制與自由：按錯或想重來都有出口，示範可以重設、忘記密碼頁可以回登入，會動的背景也能按暫停。請在這裡寫明哪些問題是你自己判斷的，哪些是工具或 AI 提出、你同意後採用的。</aside>
+</section>
+<section id="beforeafter">
+<p class="eyebrow">PART B · 07 設計原則檢查</p>
+<h2 class="t">Before／After：發現問題 → 依據原則 → 修正</h2>
+<div style="display:flex;flex-direction:column;gap:24px;margin-top:36px">
+<div class="ba">
+<div class="card step fragment" data-fragment-index="1" style="padding:26px"><p class="lab no">BEFORE · 燃料計算</p><p>用完成率換算距離：多加一個目標，完成率下降，火箭反而飛得更少。</p></div>
+<div class="arrow step fragment" data-fragment-index="2" style="box-shadow:none"><p style="font-size:56px;font-weight:900;color:#ff8247;margin:0">→</p></div>
+<div class="card step fragment" data-fragment-index="2" style="padding:26px;border:2px solid #4fe0b5"><p class="lab ok">AFTER · 依據 Nielsen #2 符合真實世界</p><p>每日固定目標 100 燃料，燃料絕對累積：努力越多就飛越遠，100 天抵達海王星。</p></div>
+</div>
+<div class="ba">
+<div class="card step fragment" data-fragment-index="3" style="padding:26px"><p class="lab no">BEFORE · 登入主視覺</p><p>只有一支火箭，看不出要飛去哪、現在在哪。</p></div>
+<div class="arrow step fragment" data-fragment-index="4" style="box-shadow:none"><p style="font-size:56px;font-weight:900;color:#ff8247;margin:0">→</p></div>
+<div class="card step fragment" data-fragment-index="4" style="padding:26px;border:2px solid #4fe0b5"><p class="lab ok">AFTER · 依據 #1 狀態可見＋心智模型</p><p>從地球出發、行星依真實順序排列的螺旋航道，加上「新的起點」星圖。</p></div>
+</div>
+<div class="ba">
+<div class="card step fragment" data-fragment-index="5" style="padding:26px"><p class="lab no">BEFORE · 首屏按鈕</p><p>「先試玩看看」和「免費建立帳號」兩顆按鈕並排，第一次來不知道先按哪個。</p></div>
+<div class="arrow step fragment" data-fragment-index="6" style="box-shadow:none"><p style="font-size:56px;font-weight:900;color:#ff8247;margin:0">→</p></div>
+<div class="card step fragment" data-fragment-index="6" style="padding:26px;border:2px solid #4fe0b5"><p class="lab ok">AFTER · 依據 Hick's Law</p><p>只留一顆橘色「先試玩看看」，「免費建立帳號」降為文字連結，一眼就知道先做什麼。</p></div>
+</div>
+</div>
+<p class="pg">22</p>
+<aside class="notes">三組都是實際做過的網頁調整。簡報時依序出現：每一組先 Before，再按一下出現箭頭和 After。第三組是首屏按鈕：兩顆並排改成一顆主要按鈕，對應第 16 頁的第一個標註。按鈕對比度修正已列在第 25 頁下一步，修完後可再加一組。</aside>
+</section>
+<section id="demo" class="dark">
+<p class="eyebrow">PART B · 08 實際操作展示</p>
+<h2 class="t">現場操作：從首頁到完成今天的任務</h2>
+<div class="cards c3" style="margin-top:36px;gap:20px">
+<div class="card" style="padding:26px"><span class="num">1</span><p>首頁按「先試玩看看」，進入動手試試</p></div>
+<div class="card" style="padding:26px"><span class="num">2</span><p>勾選兩個目標，看今日燃料增加</p></div>
+<div class="card" style="padding:26px"><span class="num">3</span><p>飛行進度：火箭到哪、還剩多遠</p></div>
+<div class="card" style="padding:26px"><span class="num">4</span><p>好友排行：晉升區與團隊獎勵</p></div>
+<div class="card" style="padding:26px"><span class="num">5</span><p>登入輸入錯誤 Email，看錯誤狀態</p></div>
+<div class="card" style="padding:26px"><span class="num">6</span><p>把視窗拉窄，切到手機版</p></div>
+</div>
+<p class="lede" style="font-size:26px;margin-top:28px">約 4 分鐘，直接開 GitHub Pages 網站操作（取代 Figma Prototype）。備案：預錄操作影片；index.html 可離線開啟，但 3D 改裝台需要網路。</p>
+<p class="pg">23</p>
+<aside class="notes">報告前一天確認 Pages 網址能開、首屏輪播正常；改裝台要載入 three.js，現場網路不穩就跳過它，改播影片。</aside>
+</section>
+<section id="ai">
+<p class="eyebrow">PART C · 09 AI 協作紀錄</p>
+<h2 class="t">AI 給選項，決定由我來做</h2>
+<div class="tbx" style="margin-top:36px">
+<div class="tbh" style="grid-template-columns:170px 400px 400px 1fr"><span>使用階段</span><span>我問了什麼</span><span>AI 給了什麼</span><span>我的決定與理由</span></div>
+<div class="tbr brk fragment" data-fragment-index="1" style="grid-template-columns:170px 400px 400px 1fr"><span>規則設計</span><span>比較燃料怎麼換算距離</span><span>完成率模型、固定目標模型</span><span>選每日固定 100 燃料：多加目標不該讓距離變少</span></div>
+<div class="tbr brk fragment" data-fragment-index="2" style="grid-template-columns:170px 400px 400px 1fr"><span>品牌</span><span>用太空英文字設計 Logo</span><span>多個字樣與配色版本</span><span>選黃色取景框「ORVECT」：深色背景上最醒目</span></div>
+<div class="tbr brk fragment" data-fragment-index="3" style="grid-template-columns:170px 400px 400px 1fr"><span>首頁視覺</span><span>產生首頁主視覺插圖</span><span>扁平卡通風格插畫</span><span><b>沒照做</b>：改用寫實電影感照片，跟太空題材的質感一致</span></div>
+<div class="tbr brk fragment" data-fragment-index="4" style="grid-template-columns:170px 400px 400px 1fr"><span>原則檢查</span><span>用 Nielsen 原則檢查網頁</span><span>#4 一致性「部分違反」（按鈕對比不足）</span><span>原則頁改放符合的 #3 使用者控制，問題移到「下一步」待修</span></div>
+<div class="tbr brk fragment" data-fragment-index="5" style="grid-template-columns:170px 400px 400px 1fr"><span>響應式</span><span>依最新網站列出各斷點的改變</span><span>對照 CSS 整理出 6 個斷點</span><span>採用，並改成由寬到窄逐一出現</span></div>
+</div>
+<p class="pg">24</p>
+<aside class="notes">簡報時每按一下出現一列。第三列「沒照做」的經過請依你自己的實際情況確認或改寫；如果當時不是 AI 先給扁平插畫，就換成另一次你沒採用 AI 建議的例子。最後兩列是做這份簡報時的實際紀錄：原則檢查、斷點整理，理由請用你自己的話補充。</aside>
+</section>
+<section id="future">
+<p class="eyebrow">PART C · 10 未來目標與下一步</p>
+<h2 class="t">未來的模式：每人每週至少 4 天回來達成任務</h2>
+<div class="cards c2" style="margin-top:36px;gap:20px">
+<div class="card step fragment" data-fragment-index="1" style="padding:26px"><p class="k">目前完成度</p><p>完成：首頁、目標、飛行進度、排行、改裝、方案、登入、FAQ（單頁示範）。<br>未完成：真實帳號與存檔、空狀態與載入畫面。</p></div>
+<div class="card step fragment" data-fragment-index="2" style="padding:26px"><p class="k">長期目標（可檢驗）</p><p>使用者平均每週打卡 ≥ 4 天；新用戶第 7 天仍打卡的比例達 [70]%。</p></div>
+<div class="card step fragment" data-fragment-index="3" style="padding:26px"><p class="k">未來功能（依優先順序）</p><p>1. 帳號與資料儲存　2. 每週飛行日誌　3. 團隊挑戰賽</p></div>
+<div class="card step fragment" data-fragment-index="4" style="padding:26px"><p class="k">下一步</p><p>1. 把寫在 PJ_CFG 的示範數字改成真實資料，先用瀏覽器 localStorage 存打卡紀錄。<br>2. 修正按鈕對比：白字配橘色只有 3.7:1（淺色）和 2.5:1（深色），改用深藍字 #0D1233 可達 7.4:1。</p></div>
+</div>
+<p class="pg">25</p>
+<aside class="notes">簡報時四張卡依序出現：目前完成度 → 長期目標 → 未來功能 → 下一步。「讓生活更方便」不算目標；這裡用打卡天數與第 7 天留存來判斷。百分比請填你自己設定的目標值。下一步第 2 項是用 WCAG 公式檢查出來的：白字配橘色按鈕未達 WCAG AA（一般文字需 4.5:1），深色模式更低；右上角 CTA 已經改用深藍字，其他按鈕會照這個做法統一。</aside>
+</section>
+<section id="end" class="dark">
+<div style="flex:1;display:flex;gap:80px;align-items:center">
+<div style="flex:1">
+<p class="eyebrow">謝謝聆聽 · Q&amp;A</p>
+<h2 style="font-size:96px;font-weight:900;margin:16px 0 0;line-height:1.1">凡事都有開始，<br>為什麼不是現在？</h2>
+<div class="cards c2" style="margin-top:56px">
+<div class="card"><p class="k">網站（實際操作）</p><p style="font-size:28px">pegit404.github.io/orbit2</p></div>
+<div class="card"><p class="k">原始碼</p><p style="font-size:28px">github.com/pegit404/orbit2</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center">
+<img src="img/c6b7f065.png" alt="QR code，連到推進號網站 pegit404.github.io/orbit2" style="width:380px;height:380px;border-radius:16px">
+<p class="cap">掃描開啟網站，直接試玩</p>
+</div>
+</div>
+<p class="pg">26</p>
+<aside class="notes">參考 Noctra 最後放 QR code。QR code 連到網站 pegit404.github.io/orbit2，台下可以直接用手機試玩。規範要求的 Figma 連結改放網站與 GitHub 連結，記得設為公開可檢視。</aside>
+</section>
+</div>
+</div>
+<script src="lib/reveal.js"></script>
+<script src="lib/plugin/notes.js"></script>
+<script>
+{
+  const deck = new Reveal({
+    width: 1920, height: 1080, margin: 0, minScale: 0.05, maxScale: 2,
+    center: false, display: 'flex', hash: false, history: false,
+    controls: true, progress: true, slideNumber: false,
+    transition: 'slide', backgroundTransition: 'fade',
+    plugins: [RevealNotes]
+  });
+  // 進入每一頁時重播該頁的進場動畫（.rise、封面淡入等）
+  const replay = (slide) => {
+    if (!slide) return;
+    const els = [slide, ...slide.querySelectorAll('*')];
+    for (const el of els) {
+      if (getComputedStyle(el).animationName !== 'none') {
+        el.style.animationName = 'none';
+        void el.offsetWidth;
+        el.style.animationName = '';
+      }
+    }
+  };
+  window.deck = deck;
+  deck.initialize().then(() => replay(deck.getCurrentSlide()));
+  deck.on('slidechanged', (e) => replay(e.currentSlide));
+}
+</script>
+</body>
+</html>
